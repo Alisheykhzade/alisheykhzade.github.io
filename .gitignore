@@ -1,0 +1,21 @@
+# Publish application inputs only; retain local QA and archives privately.
+/*
+!/.gitignore
+!/.github/
+!/.npmrc
+!/README.md
+!/package.json
+!/package-lock.json
+!/vite.config.mjs
+!/index.html
+!/src/
+!/public/
+!/scripts/
+!/tests/
+!/worker/
+!/.openai/
+/.openai/*
+!/.openai/hosting.json
+**/.DS_Store
+*.bak
+**/.env*

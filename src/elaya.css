@@ -1,0 +1,572 @@
+@font-face {
+  font-family: Cabinet;
+  src: url('/assets/cabinet-regular.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Cabinet;
+  src: url('/assets/cabinet-bold.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+
+:root {
+  --page: #eeeeec;
+  --surface: #f7f7f5;
+  --ink: #282a29;
+  --primary: var(--ink);
+  --secondary: #626663;
+  --line: #dfE1dc;
+  --focus: #436450;
+  --sidebar-width: clamp(300px, 28vw, 420px);
+  --panel-radius: 20px;
+  --gutter: 12px;
+}
+
+html {
+  scroll-padding-top: 20px;
+}
+
+html[lang=en] {
+  font-family: Cabinet, sans-serif;
+}
+
+body {
+  min-width: 320px;
+}
+
+.portfolio-layout {
+  --rail-edge: calc(var(--sidebar-width) + 24px);
+  --rail-direction: 90deg;
+  background: linear-gradient(var(--rail-direction), var(--page) var(--rail-edge), #fff var(--rail-edge));
+  display: grid;
+  grid-template-columns: var(--sidebar-width) minmax(0, 1fr);
+  gap: 12px;
+  align-items: start;
+  max-width: 2200px;
+  margin-inline: auto;
+  padding: 12px;
+}
+
+[dir=rtl] .portfolio-layout {
+  --rail-direction: 270deg;
+}
+
+.profile-sidebar {
+  position: sticky;
+  top: 12px;
+  height: calc(100dvh - 24px);
+  min-height: 0;
+  z-index: 5;
+}
+
+.profile-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  height: 100%;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  border: 1px solid #e2e3df;
+  border-radius: var(--panel-radius);
+  background: #fff;
+  padding: clamp(24px, 2.7vw, 44px);
+}
+
+.profile-toolbar,
+.profile-toolbar nav,
+.profile-actions,
+.profile-socials {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.profile-toolbar {
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.profile-toolbar nav {
+  gap: clamp(10px, 1.3vw, 24px);
+  font-size: 13px;
+}
+
+.profile-toolbar nav a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  white-space: nowrap;
+  position: relative;
+}
+
+.profile-toolbar nav a::after {
+  content: '';
+  position: absolute;
+  inset-inline: 0;
+  bottom: 3px;
+  height: 1px;
+  background: var(--focus);
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 200ms ease;
+}
+
+.profile-toolbar nav a[aria-current],
+.profile-toolbar nav a:hover {
+  color: var(--focus);
+}
+
+.profile-toolbar nav a[aria-current]::after,
+.profile-toolbar nav a:hover::after {
+  transform: scaleX(1);
+}
+
+.profile-language {
+  min-width: 44px;
+  min-height: 44px;
+  font-family: Cabinet, Estedad, sans-serif;
+  font-size: 13px;
+  color: var(--secondary);
+  border: 1px solid var(--line);
+  border-radius: 9px;
+}
+
+.profile-intro {
+  padding-top: 8px;
+}
+
+.profile-name {
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 22px;
+}
+
+.profile-name span {
+  display: block;
+  font-size: 12px;
+  color: var(--secondary);
+  margin-top: 2px;
+}
+
+.profile-intro h1 {
+  max-width: 100%;
+  font-size: clamp(25px, 2.1vw, 34px);
+  font-weight: 500;
+  line-height: 1.65;
+  text-wrap: balance;
+}
+
+.profile-description {
+  color: var(--secondary);
+  font-size: 15px;
+  line-height: 2;
+  margin-top: 16px;
+}
+
+.profile-actions {
+  gap: 18px;
+  flex-wrap: wrap;
+  margin-top: 26px;
+}
+
+.profile-primary {
+  background: var(--primary);
+  color: #fff;
+  min-height: 46px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  border-radius: 10px;
+  padding: 10px 16px;
+  font-size: 14px;
+  transition: background 200ms ease;
+}
+
+.profile-primary:hover {
+  color: #fff;
+  background: var(--focus);
+}
+
+.profile-primary svg {
+  width: 20px;
+  height: 20px;
+  transform: rotate(180deg);
+}
+
+.profile-resume {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+
+.profile-resume span {
+  font: 400 11px Cabinet, sans-serif;
+  color: var(--secondary);
+}
+
+.profile-details {
+  display: grid;
+  gap: 18px;
+  margin-top: auto;
+  padding-top: 28px;
+  border-top: 1px solid var(--line);
+}
+
+.profile-detail > span {
+  display: block;
+  font-size: 12px;
+  color: var(--secondary);
+  margin-bottom: 4px;
+}
+
+.profile-detail > a,
+.profile-socials a {
+  display: inline-flex;
+  min-height: 36px;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  font-family: Cabinet, sans-serif;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.profile-detail > a {
+  min-height: 44px;
+}
+
+.profile-socials a {
+  min-height: 44px;
+}
+
+.profile-focus {
+  font-size: 12px;
+  color: var(--secondary);
+  line-height: 1.9;
+}
+
+.profile-bottom-link {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 44px;
+  font-size: 12px;
+  color: var(--secondary);
+}
+
+.portfolio-main {
+  min-width: 0;
+  padding-inline-start: 12px;
+}
+
+.portfolio-main .page-shell,
+.portfolio-main .text-shell,
+.portfolio-main .services-section {
+  width: 100%;
+  padding-inline: 0;
+  max-width: none;
+}
+
+.work-grid {
+  gap: 12px;
+}
+
+.portfolio-main .services-section {
+  margin-top: 80px;
+}
+
+.services-section > h2 {
+  padding-inline: 14px;
+  font-size: 23px;
+}
+
+.service-card {
+  border-radius: var(--panel-radius);
+  background: #fff;
+}
+
+.service-copy > p {
+  color: var(--secondary);
+}
+
+.portfolio-main .about-section,
+.portfolio-main .contact-section {
+  border: 0;
+  margin-top: 80px;
+  padding: 36px;
+  background: #fff;
+  border-radius: var(--panel-radius);
+}
+
+.portfolio-main .about-section {
+  grid-template-columns: 1fr;
+  gap: 22px;
+}
+
+.about-copy {
+  max-width: 66ch;
+}
+
+.about-section h2,
+.contact-section > h2 {
+  font-size: 25px;
+}
+
+.about-lead {
+  font-size: 18px;
+}
+
+.contact-email {
+  font-family: Cabinet, sans-serif;
+  font-size: clamp(22px, 2.4vw, 34px);
+}
+
+.contact-paths {
+  gap: 32px;
+  margin-top: 36px;
+}
+
+.contact-links a[dir=ltr],
+.file-type {
+  font-family: Cabinet, sans-serif;
+}
+
+.portfolio-main .site-footer {
+  margin-top: 24px;
+  padding-inline: 14px;
+}
+
+html[lang=en] .profile-intro h1 {
+  font-size: clamp(28px, 2.5vw, 38px);
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+}
+
+html[lang=en] .profile-description {
+  line-height: 1.55;
+  font-size: 17px;
+}
+
+html[lang=en] .profile-primary svg {
+  transform: none;
+}
+
+html[lang=en] .profile-name {
+  font-size: 17px;
+}
+
+@media (max-height: 850px) and (min-width: 900px) {
+  .profile-panel {
+    gap: 22px;
+    padding-block: 22px;
+  }
+  .profile-intro {
+    padding-top: 0;
+  }
+  .profile-name {
+    margin-bottom: 16px;
+  }
+  .profile-description {
+    font-size: 14px;
+    line-height: 1.9;
+  }
+  .profile-details {
+    padding-top: 18px;
+    gap: 10px;
+  }
+  .profile-bottom-link {
+    display: none;
+  }
+}
+
+@media (max-width: 1100px) and (min-width: 900px) {
+  .profile-panel {
+    padding-inline: 24px;
+  }
+}
+
+@media (max-width: 899px) {
+  .portfolio-layout {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 12px;
+    gap: 12px;
+    background: var(--page);
+  }
+  .portfolio-main {
+    background: #fff;
+    margin-inline: -12px;
+    padding: 6px 12px 0;
+  }
+  .profile-sidebar {
+    height: auto;
+    position: static;
+  }
+  .profile-panel {
+    padding: 24px;
+    gap: 28px;
+  }
+  .profile-toolbar nav {
+    gap: 24px;
+    font-size: 14px;
+  }
+  .profile-intro {
+    padding: 4px 0 12px;
+  }
+  .profile-intro h1 {
+    font-size: 30px;
+    max-width: 620px;
+  }
+  .profile-description {
+    max-width: 62ch;
+    font-size: 16px;
+  }
+  .profile-details,
+  .profile-bottom-link {
+    display: none;
+  }
+  .work-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  .profile-panel {
+    padding: 20px;
+    gap: 28px;
+  }
+  .profile-intro h1 {
+    font-size: 28px;
+  }
+  .profile-description {
+    font-size: 16px;
+    line-height: 1.95;
+  }
+  .profile-toolbar nav {
+    gap: 20px;
+    font-size: 13px;
+  }
+  .profile-name {
+    margin-bottom: 20px;
+  }
+  .work-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .portfolio-main .about-section,
+  .portfolio-main .contact-section {
+    padding: 26px 22px;
+    margin-top: 56px;
+  }
+  .portfolio-main .services-section {
+    margin-top: 56px;
+  }
+  .contact-paths {
+    grid-template-columns: 1fr;
+  }
+  .contact-email {
+    letter-spacing: -0.02em;
+    font-size: 23px;
+  }
+}
+
+.gallery-nav {
+  display: flex;
+  width: fit-content;
+  max-width: 100%;
+  gap: 16px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--line);
+}
+
+.gallery-nav button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-height: 40px;
+  padding-inline: 6px;
+  color: var(--primary);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.gallery-nav button svg {
+  width: 14px;
+  height: 14px;
+  flex: none;
+}
+
+.gallery-nav button[aria-selected=true]::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 -1px;
+  height: 2px;
+  border-radius: 2px 2px 0 0;
+  background: currentColor;
+}
+
+.gallery-category-title {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.gallery-category-description {
+  color: var(--secondary);
+  font-size: 15px;
+  line-height: 1.75;
+  margin: 0 7px 15px;
+}
+
+.project-caption-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 8px;
+}
+
+.project-badge {
+  border: 1px solid color-mix(in srgb, currentColor 38%, transparent);
+  border-radius: 4px;
+  padding-inline: 6px;
+  font-size: 12px;
+}
+
+.project-role {
+  max-width: 780px;
+  margin-bottom: 28px;
+}
+
+@media (max-width: 700px) {
+  .gallery-nav {
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+  .gallery-nav button {
+    min-height: 44px;
+    padding-inline: 4px;
+    gap: 4px;
+    font-size: 12px;
+  }
+  .gallery-nav button svg {
+    width: 12px;
+    height: 12px;
+  }
+  .gallery-category-description {
+    font-size: 14px;
+    margin-inline: 4px;
+  }
+}
+
+@media (max-width: 360px) {
+  .gallery-nav button svg { display: none; }
+}

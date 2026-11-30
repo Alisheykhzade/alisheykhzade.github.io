@@ -1,0 +1,912 @@
+@font-face {
+  font-family: Cabinet;
+  src: url('/assets/cabinet-regular.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Cabinet;
+  src: url('/assets/cabinet-bold.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+
+:root {
+  --page: #f9f8f6;
+  --surface: #f2f0eb;
+  --ink: #111110;
+  --secondary: #62615c;
+  --line: #e4e2dc;
+  --focus: #111110;
+  --gutter: 0px;
+  --margin: clamp(18px, 3.6vw, 56px);
+  background: var(--page);
+  color: var(--ink);
+}
+
+html {
+  scroll-padding-top: 76px;
+}
+
+body {
+  background: var(--page);
+  color: var(--ink);
+  min-width: 320px;
+}
+
+html[lang='en'] {
+  font-family: Space, Arial, sans-serif;
+}
+
+html[lang='en'] h1,
+html[lang='en'] h2,
+html[lang='en'] h3,
+html[lang='en'] .swiss-brand span {
+  font-family: Cabinet, Space, sans-serif;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.swiss-shell {
+  width: min(100%, 1520px);
+  margin-inline: auto;
+  padding-inline: var(--margin);
+}
+
+/* =========================================================
+   Swiss Minimal Sticky Header + Scroll Progress Hairline
+   ========================================================= */
+.swiss-header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: rgba(249, 248, 246, 0.88);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--line);
+}
+
+.swiss-header-inner {
+  min-height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.swiss-brand {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 10px;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  white-space: nowrap;
+}
+
+.swiss-brand small {
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--secondary);
+}
+
+.swiss-header-end {
+  display: flex;
+  align-items: center;
+  gap: clamp(16px, 2.5vw, 36px);
+}
+
+.swiss-nav {
+  display: flex;
+  align-items: center;
+  gap: clamp(14px, 2vw, 28px);
+}
+
+.swiss-nav a {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  font-size: 13.5px;
+  color: var(--secondary);
+  white-space: nowrap;
+  transition: color 160ms ease;
+}
+
+.swiss-nav a::after {
+  content: '';
+  position: absolute;
+  inset-inline: 0;
+  bottom: 6px;
+  height: 1.5px;
+  background: var(--ink);
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 200ms ease;
+}
+
+[dir='ltr'] .swiss-nav a::after {
+  transform-origin: left;
+}
+
+.swiss-nav a:hover,
+.swiss-nav a[aria-current] {
+  color: var(--ink);
+}
+
+.swiss-nav a[aria-current] {
+  font-weight: 600;
+}
+
+.swiss-nav a[aria-current]::after,
+.swiss-nav a:hover::after {
+  transform: scaleX(1);
+}
+
+.swiss-lang {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 36px;
+  padding-inline: 4px;
+  font-family: Cabinet, Space, sans-serif;
+  font-size: 13px;
+  color: var(--secondary);
+}
+
+.swiss-lang .is-active {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.swiss-lang .lang-slash {
+  opacity: 0.4;
+}
+
+.header-progress {
+  position: absolute;
+  inset-inline: 0;
+  bottom: -1px;
+  height: 1.5px;
+  background: var(--ink);
+  transform: scaleX(0);
+  transform-origin: right;
+}
+
+[dir='ltr'] .header-progress {
+  transform-origin: left;
+}
+
+/* =========================================================
+   Swiss Hero (Asymmetric 1px Vertical Hairline Split)
+   ========================================================= */
+.swiss-hero {
+  border-bottom: 1px solid var(--line);
+  overflow: hidden;
+}
+
+.swiss-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  align-items: stretch;
+}
+
+.hero-headline-col {
+  padding-block: clamp(36px, 5vw, 68px);
+  padding-inline-end: clamp(20px, 4vw, 56px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.hero-headline-col h1 {
+  font-size: clamp(34px, 4.4vw, 64px);
+  font-weight: 700;
+  line-height: 1.18;
+  letter-spacing: -0.025em;
+  color: var(--ink);
+  text-wrap: balance;
+  max-width: 14ch;
+}
+
+html[lang='en'] .hero-headline-col h1 {
+  font-size: clamp(38px, 4.8vw, 70px);
+  line-height: 1.03;
+  letter-spacing: -0.035em;
+}
+
+.hero-meta-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  font-size: 12.5px;
+  color: var(--secondary);
+}
+
+.meta-dot {
+  opacity: 0.45;
+}
+
+.hero-bio-col {
+  border-inline-start: 1px solid var(--line);
+  padding-block: clamp(36px, 5vw, 68px);
+  padding-inline-start: clamp(20px, 3.5vw, 48px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.hero-bio {
+  font-size: clamp(15px, 1.25vw, 18px);
+  line-height: 1.85;
+  color: var(--secondary);
+  max-width: 44ch;
+}
+
+html[lang='en'] .hero-bio {
+  line-height: 1.55;
+}
+
+.hero-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 22px;
+  font-size: 13.5px;
+}
+
+.swiss-action-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 18px;
+  background: var(--ink);
+  color: #fff;
+  border-radius: 4px;
+  font-weight: 600;
+  transition: opacity 180ms ease, transform 180ms ease;
+}
+
+.swiss-action-primary:hover {
+  color: #fff;
+  opacity: 0.88;
+  transform: translateY(-1px);
+}
+
+.swiss-action-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  color: var(--ink);
+  font-weight: 500;
+  border-bottom: 1px solid var(--line);
+  transition: border-color 180ms ease;
+}
+
+.swiss-action-link span {
+  font-family: Cabinet, Space, sans-serif;
+  font-size: 12px;
+  color: var(--secondary);
+}
+
+.swiss-action-link:hover {
+  border-color: var(--ink);
+}
+
+/* =========================================================
+   Swiss Index Bar + Asymmetric Museum Grid
+   ========================================================= */
+.swiss-gallery {
+  scroll-margin-top: 64px;
+}
+
+.swiss-index-bar {
+  border-bottom: 1px solid var(--line);
+  background: var(--page);
+}
+
+.swiss-index-bar-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+  min-height: 58px;
+}
+
+.swiss-tablist {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: clamp(14px, 2.4vw, 32px);
+}
+
+.swiss-tablist button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 56px;
+  font-size: 13.5px;
+  color: var(--secondary);
+  transition: color 160ms ease;
+}
+
+.swiss-tablist button .tab-num {
+  font-family: Cabinet, Space, sans-serif;
+  font-size: 11px;
+  opacity: 0.65;
+}
+
+.swiss-tablist button .tab-count {
+  font-family: Cabinet, Space, sans-serif;
+  font-size: 11px;
+  color: var(--secondary);
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  padding: 0 5px;
+  line-height: 1.5;
+}
+
+.swiss-tablist button:hover {
+  color: var(--ink);
+}
+
+.swiss-tablist button[aria-selected='true'] {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.swiss-tablist button[aria-selected='true'] .tab-count {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+
+.swiss-tablist button[aria-selected='true']::after {
+  content: '';
+  position: absolute;
+  inset-inline: 0;
+  bottom: -1px;
+  height: 2px;
+  background: var(--ink);
+}
+
+.swiss-category-summary {
+  font-size: 13px;
+  color: var(--secondary);
+}
+
+.swiss-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  border-bottom: 1px solid var(--line);
+}
+
+.swiss-cell {
+  min-width: 0;
+  grid-column: span 4;
+  border-bottom: 1px solid var(--line);
+  border-inline-end: 1px solid var(--line);
+  padding: clamp(20px, 2.4vw, 34px);
+}
+
+/* Remove double outer edge on start/end by framing grid cleanly */
+.swiss-grid {
+  border-inline-start: 1px solid var(--line);
+}
+
+.swiss-cell.span-6 {
+  grid-column: span 6;
+}
+
+.swiss-cell.span-4 {
+  grid-column: span 4;
+}
+
+.swiss-cell.span-3 {
+  grid-column: span 3;
+}
+
+.swiss-cell--offset {
+  padding-top: clamp(68px, 8vw, 136px);
+}
+
+.swiss-cell-link {
+  display: block;
+}
+
+.swiss-media-frame {
+  overflow: hidden;
+  border-radius: 3px;
+}
+
+.swiss-media-frame .cover-art {
+  border-radius: 3px;
+}
+
+.swiss-media-frame .cover-art__media {
+  aspect-ratio: auto;
+  height: clamp(210px, 20vw, 280px);
+}
+
+.swiss-cell--lead .swiss-media-frame .cover-art__media {
+  height: clamp(280px, 28vw, 390px);
+}
+
+.swiss-cell.span-3 .swiss-media-frame .cover-art__media {
+  height: clamp(190px, 16.5vw, 240px);
+}
+
+.swiss-cell--lead .cover-art--mobile .cover-art__media {
+  height: clamp(280px, 28vw, 390px);
+}
+
+.swiss-caption {
+  padding-top: 16px;
+}
+
+.swiss-caption-top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.swiss-caption-top h3 {
+  font-size: clamp(16px, 1.35vw, 20px);
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.35;
+}
+
+.swiss-num {
+  font-family: Cabinet, Space, sans-serif;
+  font-weight: 500;
+  font-size: 0.9em;
+  color: var(--secondary);
+}
+
+.swiss-dash {
+  color: var(--secondary);
+  font-weight: 400;
+}
+
+.swiss-arrow {
+  font-family: Cabinet, Space, sans-serif;
+  font-size: 16px;
+  color: var(--secondary);
+  transition: transform 200ms ease, color 200ms ease;
+  flex-shrink: 0;
+}
+
+.swiss-cell-link:hover .swiss-arrow {
+  color: var(--ink);
+  transform: translate(3px, -3px);
+}
+
+[dir='rtl'] .swiss-cell-link:hover .swiss-arrow {
+  transform: translate(-3px, -3px);
+}
+
+.swiss-caption-sub {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+  margin-top: 4px;
+}
+
+.swiss-type {
+  font-size: 13px;
+  color: var(--secondary);
+}
+
+.swiss-badge {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  padding: 0 6px;
+  line-height: 1.6;
+}
+
+.swiss-desc {
+  margin-top: 8px;
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--secondary);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* =========================================================
+   Swiss Section Header & Services (Architectural 1px Grid)
+   ========================================================= */
+.swiss-section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px 32px;
+  margin-bottom: 28px;
+}
+
+.swiss-section-index {
+  display: block;
+  font-family: Cabinet, Space, sans-serif;
+  font-size: 12px;
+  color: var(--secondary);
+  margin-bottom: 6px;
+}
+
+.swiss-section-head h2 {
+  font-size: clamp(24px, 2.6vw, 34px);
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.swiss-section-lead {
+  max-width: 52ch;
+  font-size: 14.5px;
+  color: var(--secondary);
+  line-height: 1.8;
+}
+
+.swiss-main .services-section {
+  width: 100%;
+  margin-top: clamp(64px, 8vw, 112px);
+}
+
+.swiss-main .services-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0;
+  border-top: 1px solid var(--line);
+  border-inline-start: 1px solid var(--line);
+}
+
+.swiss-main .service-card {
+  border-radius: 0;
+  background: var(--page);
+  border-bottom: 1px solid var(--line);
+  border-inline-end: 1px solid var(--line);
+  min-height: 310px;
+  padding: 26px;
+  transition: background-color 200ms ease;
+}
+
+.swiss-main .service-card:hover {
+  background: #ffffff;
+}
+
+.service-num {
+  position: absolute;
+  inset-block-start: 18px;
+  inset-inline-start: 22px;
+  font-family: Cabinet, Space, sans-serif;
+  font-size: 12px;
+  color: var(--secondary);
+}
+
+.swiss-main .service-art {
+  --mf-bg: var(--page);
+  height: 145px;
+  min-height: 145px;
+}
+
+.swiss-main .service-card:hover .service-art {
+  --mf-bg: #ffffff;
+}
+
+.swiss-main .service-expand::before {
+  background: var(--surface);
+}
+
+.swiss-main .service-copy h3 {
+  font-size: 16.5px;
+  font-weight: 700;
+}
+
+/* =========================================================
+   Swiss About Pillars
+   ========================================================= */
+.swiss-about {
+  margin-top: clamp(64px, 8vw, 112px);
+  scroll-margin-top: 76px;
+}
+
+.pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-top: 1px solid var(--line);
+  border-inline-start: 1px solid var(--line);
+}
+
+.pillar-item {
+  border-bottom: 1px solid var(--line);
+  border-inline-end: 1px solid var(--line);
+  padding: clamp(22px, 2.8vw, 36px);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.pillar-num {
+  font-family: Cabinet, Space, sans-serif;
+  font-size: 12px;
+  color: var(--secondary);
+}
+
+.pillar-item h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.pillar-item p {
+  font-size: 14.5px;
+  line-height: 1.95;
+  color: var(--secondary);
+}
+
+/* =========================================================
+   Swiss Contact Section (Pure Alabaster Hairline Grid)
+   ========================================================= */
+.swiss-contact {
+  margin-top: clamp(64px, 8vw, 112px);
+  padding-top: clamp(44px, 6vw, 72px);
+  border-top: 1px solid var(--line);
+  scroll-margin-top: 76px;
+}
+
+.swiss-contact-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.swiss-contact-top h2 {
+  font-size: clamp(24px, 2.8vw, 36px);
+  font-weight: 700;
+}
+
+.swiss-lang--contact {
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 4px 12px;
+  background: #fff;
+}
+
+.swiss-email-band {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 24px;
+  margin-top: 24px;
+}
+
+.swiss-contact .contact-email {
+  margin-top: 0;
+  font-family: Cabinet, Space, sans-serif;
+  font-size: clamp(22px, 3.2vw, 44px);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+.swiss-copy-btn {
+  min-height: 40px;
+  padding: 7px 16px;
+  border: 1px solid var(--ink);
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 600;
+  background: transparent;
+  color: var(--ink);
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+.swiss-copy-btn:hover {
+  background: var(--ink);
+  color: #fff;
+}
+
+.swiss-contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-top: 1px solid var(--line);
+  border-inline-start: 1px solid var(--line);
+  margin-top: 24px;
+}
+
+.swiss-contact-col {
+  border-bottom: 1px solid var(--line);
+  border-inline-end: 1px solid var(--line);
+  padding: clamp(22px, 3vw, 36px);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.swiss-contact-col h3 {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.swiss-contact-col p {
+  font-size: 14.5px;
+  line-height: 1.9;
+  color: var(--secondary);
+}
+
+.swiss-contact-col .text-link {
+  margin-top: auto;
+  width: fit-content;
+  font-weight: 600;
+}
+
+.swiss-contact .contact-links {
+  margin-top: 28px;
+}
+
+.swiss-main .site-footer {
+  margin-top: 56px;
+  padding-block: 24px 40px;
+  border-top: 1px solid var(--line);
+  font-size: 13px;
+  color: var(--secondary);
+}
+
+/* =========================================================
+   Swiss Case Study Modal Overrides
+   ========================================================= */
+.project-dialog {
+  background: var(--page);
+  border-radius: 6px;
+}
+
+.dialog-toolbar {
+  background: rgba(249, 248, 246, 0.94);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
+}
+
+.dialog-toolbar-meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.dialog-cat-label {
+  font-size: 12px;
+  color: var(--secondary);
+  border-inline-end: 1px solid var(--line);
+  padding-inline-end: 12px;
+  white-space: nowrap;
+}
+
+.project-intro-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.swiss-role-band {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding-block: 18px;
+  gap: 20px 36px;
+  margin-bottom: 28px;
+}
+
+.swiss-role-band h3 {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--secondary);
+  margin-bottom: 6px;
+}
+
+.swiss-role-band p {
+  font-size: 15px;
+  line-height: 1.85;
+  color: var(--ink);
+}
+
+.project-role {
+  margin-bottom: 0;
+}
+
+/* =========================================================
+   Responsive Breakpoints
+   ========================================================= */
+@media (max-width: 1024px) {
+  .swiss-main .services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .pillars-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 900px) {
+  .swiss-hero-grid {
+    grid-template-columns: 1fr;
+  }
+  .hero-headline-col {
+    padding-inline-end: 0;
+    padding-bottom: 24px;
+  }
+  .hero-bio-col {
+    border-inline-start: 0;
+    border-top: 1px solid var(--line);
+    padding-inline-start: 0;
+    padding-top: 24px;
+  }
+  .swiss-cell.span-6,
+  .swiss-cell.span-4,
+  .swiss-cell.span-3 {
+    grid-column: span 6;
+  }
+  .swiss-cell--offset {
+    padding-top: clamp(20px, 2.4vw, 34px);
+  }
+  .swiss-media-frame .cover-art__media,
+  .swiss-cell--lead .swiss-media-frame .cover-art__media,
+  .swiss-cell.span-3 .swiss-media-frame .cover-art__media,
+  .swiss-cell--lead .cover-art--mobile .cover-art__media {
+    height: 220px;
+  }
+}
+
+@media (max-width: 680px) {
+  .swiss-nav {
+    display: none;
+  }
+  .swiss-brand small {
+    display: none;
+  }
+  .swiss-grid {
+    grid-template-columns: 1fr;
+  }
+  .swiss-cell.span-6,
+  .swiss-cell.span-4,
+  .swiss-cell.span-3 {
+    grid-column: span 1;
+  }
+  .swiss-main .services-grid,
+  .swiss-contact-grid {
+    grid-template-columns: 1fr;
+  }
+  .dialog-cat-label {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .swiss-arrow,
+  .swiss-action-primary,
+  .swiss-nav a::after {
+    transition: none;
+  }
+  .swiss-cell-link:hover .swiss-arrow,
+  .swiss-action-primary:hover {
+    transform: none;
+  }
+}

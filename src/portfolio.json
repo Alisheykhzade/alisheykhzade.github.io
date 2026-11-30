@@ -1,0 +1,1623 @@
+{
+  "version": 2,
+  "date": "2026-11-05",
+  "publication": "local-review-only",
+  "visualDirection": "existing layout refined for usability; no replacement visual direction selected",
+  "profile": {
+    "name": {
+      "fa": "علی شیخ‌زاده",
+      "en": "Ali Sheykhzade"
+    },
+    "headline": {
+      "fa": "از منطق محصول تا جزئیات تجربه.",
+      "en": "From product logic to the details of experience."
+    },
+    "intro": {
+      "fa": "در طراحی محصولات کاری، ساختار اطلاعات و مسیرهای استفاده را با جزئیات رابط هماهنگ می‌کنم. تمرکز من بر ابزارهای مدیریت تماس، مشتریان، پشتیبانی و دانش است.",
+      "en": "I connect information structure and task flows with the details of interface design. My work focuses on tools for call management, customer management, support and knowledge management."
+    },
+    "about": {
+      "fa": [
+        "تجربهٔ من در طراحی محصولات سازمانی، ابزارهای مرکز تلفن و سامانه‌های پشتیبانی و مدیریت دانش شکل گرفته است. در این محصولات، نظم اطلاعات، پیوستگی مسیرها و دسترسی به اقدام مناسب، مبنای تصمیم‌های طراحی هستند.",
+        "در پنل اپراتور، تجربهٔ مدیریت تماس را برای دسکتاپ و موبایل طراحی کرده‌ام. در هلپیکال، روی تیکتینگ، پنل مشتریان و پایگاه دانش کار کرده‌ام. هر یک از این بخش‌ها نیازهای متفاوتی دارند که باید در ساختاری هماهنگ پاسخ داده شوند.",
+        "در همکاری با تیم محصول و توسعه، بازخورد پشتیبانی و فروش و محدودیت‌های فنی را در تصمیم‌های طراحی لحاظ می‌کنم. دامنهٔ کار من از بررسی مسئله و سازمان‌دهی مسیرها تا طراحی رابط، الگوهای مشترک و بازبینی خروجی پیاده‌سازی‌شده ادامه دارد.",
+        "طراحی سیموتل لایت تکمیل شده است. در حال حاضر، بر طراحی الیت CRM، محصولی در حال توسعه، تمرکز دارم."
+      ],
+      "en": [
+        "My experience spans enterprise products, telephony tools, customer support systems and knowledge management. Information structure, coherent task flows and access to the appropriate action guide my design decisions.",
+        "For Operator Panel, I designed desktop and mobile call-management experiences. At Helpical, I worked on ticketing, customer panels and knowledge management, addressing distinct requirements within a coherent product structure.",
+        "I work with product and development teams, incorporating support and sales feedback alongside technical constraints. My work extends from understanding the problem and structuring task flows to interface design, shared patterns and reviewing the implemented product.",
+        "The design of Simotel Lite is complete. I am currently focused on Elite CRM, which is in development."
+      ]
+    },
+    "focus": {
+      "fa": "طراحی محصول · ساختار اطلاعات · طراحی تعامل",
+      "en": "Product design · Information architecture · Interaction design"
+    },
+    "email": "ali.sheykhzade0@gmail.com",
+    "phone": "+989031370144",
+    "linkedin": "https://www.linkedin.com/in/ali-sheykhzade/",
+    "dribbble": "https://dribbble.com/UXbyAli",
+    "resume": "/assets/ali-sheykhzade-cv-fa-2026-11.pdf",
+    "resumeSource": "Three-page Persian CV, revised 2026-11-03; Simotel Lite completed, Elite CRM in development; local visual review."
+  },
+  "featured": [
+    "operator-panel",
+    "dadmatech",
+    "crm",
+    "simotel-lite",
+    "notiman",
+    "dadmashop"
+  ],
+  "categories": [
+    {
+      "id": "enterprise",
+      "title": {
+        "fa": "نرم‌افزارهای سازمانی",
+        "en": "Enterprise Software"
+      },
+      "description": {
+        "fa": "داشبوردها، سامانه‌های مدیریت مشتریان و پنل‌های پشتیبانی",
+        "en": "Dashboards, CRM systems, and support tools"
+      },
+      "projects": [
+        "operator-panel",
+        "notiman",
+        "crm",
+        "nasim-hub",
+        "simotel-lite",
+        "paschain-dashboard-v1",
+        "helpical-knowledge",
+        "helpical-customer",
+        "simotel-wizard",
+        "helpical-ticketing",
+        "simotel-admin"
+      ]
+    },
+    {
+      "id": "websites",
+      "title": {
+        "fa": "وب‌سایت‌ها",
+        "en": "Websites"
+      },
+      "description": null,
+      "projects": [
+        "dadmatech",
+        "pharamila",
+        "chatyar",
+        "dadmashop",
+        "communere",
+        "yarabot-website",
+        "helpical-knowledge-landing",
+        "paschain-website",
+        "eightbit",
+        "hamtapay-tether",
+        "ahd-bi",
+        "buyar",
+        "benvis",
+        "helpical-legacy-landing",
+        "movie-data"
+      ]
+    },
+    {
+      "id": "mobile",
+      "title": {
+        "fa": "موبایل",
+        "en": "Mobile apps"
+      },
+      "description": null,
+      "projects": [
+        "operator-mobile",
+        "simcartel-mobile",
+        "helpical-mobile"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "pharamila",
+      "nameEn": "PhaRamila",
+      "nameFa": "فارامیلا",
+      "typeEn": "Ecommerce website design",
+      "typeFa": "طراحی وب‌سایت فروشگاهی",
+      "badge": {
+        "fa": "پروتوتایپ",
+        "en": "Prototype"
+      },
+      "descriptionEn": "A design prototype of the PhaRamila homepage, covering the store introduction, categories and product presentation.",
+      "descriptionFa": "پروتوتایپ طراحی صفحهٔ اصلی فارامیلا، شامل معرفی فروشگاه، دسته‌بندی‌ها و نمایش محصولات.",
+      "kind": "recorded_prototype_scroll",
+      "image": "/assets/work/pharamila/poster.jpg",
+      "video": "/assets/work/pharamila/preview.mp4",
+      "width": 1280,
+      "height": 720,
+      "images": [
+        {
+          "src": "/assets/work/pharamila/source-01.png",
+          "thumbnail": "/assets/work/pharamila/thumb-01.webp",
+          "width": 1440,
+          "height": 1000
+        }
+      ],
+      "featured": false,
+      "facts": null,
+      "sourceUrls": [
+        "https://www.figma.com/design/CJHceIwvAT35sIwZrM6r7D/?node-id=4-8"
+      ],
+      "cover": "/assets/work/pharamila/source-01.png",
+      "coverWidth": 1440,
+      "coverHeight": 1000,
+      "roleDraft": {
+        "fa": "طراحی رابط صفحهٔ اصلی فروشگاه، شامل معرفی برند، دسته‌بندی‌ها و نمایش محصولات در پروتوتایپ.",
+        "en": "Homepage interface design for the store prototype, including the brand introduction, categories and product presentation."
+      },
+      "statusDraft": {
+        "fa": "نمونهٔ طراحی؛ وضعیت پیاده‌سازی و انتشار هنوز تأیید نشده است.",
+        "en": "Design presentation; implementation and release status have not yet been confirmed."
+      }
+    },
+    {
+      "id": "crm",
+      "nameEn": "Elite CRM",
+      "nameFa": "الیت CRM",
+      "typeEn": "Customer management workspace design",
+      "typeFa": "طراحی فضای مدیریت مشتریان",
+      "descriptionEn": "The design of the Elite CRM workspace for contacts, companies, custom fields and notes. The product is in development.",
+      "descriptionFa": "طراحی فضای مدیریت مخاطبان، شرکت‌ها، فیلدهای سفارشی و یادداشت‌ها در الیت CRM. این محصول در حال توسعه است.",
+      "role": {
+        "fa": "طراحی محصول، رابط و تجربهٔ کاربری را به‌تنهایی بر عهده داشتم. وضعیت مشتری، مسئول پیگیری و اقدام بعدی را در ستون‌های جداگانهٔ فهرست قرار دادم.",
+        "en": "I was the sole product and UI/UX designer. I gave customer status, the follow-up owner and the next action separate columns in the list."
+      },
+      "kind": "design_scroll",
+      "image": "/motion/crm-60-poster.jpg",
+      "video": "/motion/crm-60.mp4",
+      "width": 1280,
+      "height": 800,
+      "images": [
+        {
+          "src": "/assets/work/crm/source-01.png",
+          "thumbnail": "/assets/work/crm/thumb-01.webp",
+          "width": 4320,
+          "height": 3072
+        },
+        {
+          "src": "/assets/work/crm/source-02.png",
+          "thumbnail": "/assets/work/crm/thumb-02.webp",
+          "width": 1440,
+          "height": 1024
+        }
+      ],
+      "featured": true,
+      "facts": {
+        "problem": {
+          "fa": "سازمان‌دهی اطلاعات مخاطبان، شرکت‌ها، وضعیت پیگیری و یادداشت‌ها در یک فضای کاری.",
+          "en": "Organizing contacts, companies, follow-up status and notes within one workspace."
+        },
+        "observations": [
+          {
+            "fa": "وضعیت مشتری، مسئول پیگیری و اقدام بعدی در ستون‌های مجزا ارائه شده‌اند.",
+            "en": "Customer status, the assigned owner and the next action are presented in separate columns."
+          },
+          {
+            "fa": "جست‌وجو، فیلتر و ایجاد مخاطب در نمای فهرست در دسترس قرار دارند.",
+            "en": "Search, filters and contact creation are accessible from the list view."
+          }
+        ],
+        "status": {
+          "fa": "در حال توسعه.",
+          "en": "In development."
+        },
+        "evidence": [
+          "Figma source exports"
+        ]
+      },
+      "sourceUrls": [
+        "https://www.figma.com/design/2OHthjKukbn7pEjHCbIiPe/?node-id=333-4088",
+        "https://www.figma.com/design/2OHthjKukbn7pEjHCbIiPe/?node-id=790-3305"
+      ],
+      "pilot": true,
+      "cover": "/assets/work/crm/source-02.png",
+      "coverWidth": 1440,
+      "coverHeight": 1024,
+      "website": {
+        "url": "https://hostedpbx.ir/",
+        "kind": "application"
+      }
+    },
+    {
+      "id": "dadmashop",
+      "nameEn": "DadmaShop",
+      "nameFa": "دادماشاپ",
+      "typeEn": "Shopping agent website design",
+      "typeFa": "طراحی وب‌سایت معرفی عامل خرید",
+      "descriptionEn": "Website design for DadmaShop, presenting the shopping agent, product capabilities and contact paths for businesses.",
+      "descriptionFa": "طراحی وب‌سایت دادماشاپ با ساختاری برای معرفی عامل خرید، قابلیت‌های محصول و مسیر ارتباط با کسب‌وکارها.",
+      "kind": "design_scroll",
+      "image": "/assets/work/dadmashop/poster.jpg",
+      "video": "/assets/work/dadmashop/preview.mp4",
+      "width": 1280,
+      "height": 800,
+      "images": [
+        {
+          "src": "/assets/work/dadmashop/source-01.png",
+          "thumbnail": "/assets/work/dadmashop/thumb-01.webp",
+          "width": 1440,
+          "height": 9446
+        }
+      ],
+      "featured": true,
+      "facts": {
+        "problem": {
+          "fa": "معرفی عامل خرید و توضیح قابلیت‌ها و مسیرهای اتصال محصول برای کسب‌وکارها.",
+          "en": "Introducing the shopping agent and explaining product capabilities and integration paths for businesses."
+        },
+        "observations": [
+          {
+            "fa": "قابلیت‌های محصول و نمونهٔ رابط دستیار در کنار پیام اصلی معرفی شده‌اند.",
+            "en": "Product capabilities and an assistant interface preview accompany the main introduction."
+          },
+          {
+            "fa": "ساختار صفحه از معرفی محصول به کاربردها و مسیر ارتباط ادامه می‌یابد.",
+            "en": "The page structure progresses from the product introduction to applications and contact."
+          }
+        ],
+        "status": {
+          "fa": "خروجی طراحی وب‌سایت.",
+          "en": "Website design presentation."
+        },
+        "evidence": [
+          "Figma source export and existing local DadmaShop work"
+        ]
+      },
+      "sourceUrls": [
+        "https://www.figma.com/design/9YL9mJriuuKqLQAVeXiJj8/?node-id=11-2"
+      ],
+      "cover": "/assets/work/dadmashop/source-01.png",
+      "coverWidth": 1440,
+      "coverHeight": 9446,
+      "roleDraft": {
+        "fa": "طراحی رابط وب‌سایت معرفی عامل خرید، با تمرکز بر معرفی محصول، قابلیت‌ها و مسیرهای ارتباط با کسب‌وکارها.",
+        "en": "Interface design for the shopping-agent website, focusing on the product introduction, capabilities and business contact paths."
+      },
+      "website": {
+        "url": "https://dadmashop.ir/",
+        "kind": "website"
+      }
+    },
+    {
+      "id": "notiman",
+      "nameEn": "Notiman",
+      "nameFa": "نوتیمن",
+      "typeEn": "AI assistant management interface design",
+      "typeFa": "طراحی رابط مدیریت دستیار هوشمند",
+      "descriptionEn": "Interface design for Notiman, covering assistant setup, knowledge sources, communication channels and conversation information.",
+      "descriptionFa": "طراحی رابط نوتیمن برای ساخت دستیار هوشمند و سازمان‌دهی منابع دانش، کانال‌های ارتباطی و اطلاعات گفت‌وگو.",
+      "role": {
+        "fa": "طراحی محصول، رابط و تجربهٔ کاربری را به‌تنهایی بر عهده داشتم. منابع دانش، کانال‌های ارتباطی و فضای گفت‌وگو را در بخش‌های جداگانهٔ ناوبری سازمان‌دهی کردم.",
+        "en": "I was the sole product and UI/UX designer. I organized knowledge sources, communication channels and the conversation workspace into distinct navigation sections."
+      },
+      "kind": "design_screen_sequence",
+      "image": "/assets/work/notiman/poster.jpg",
+      "video": "/assets/work/notiman/preview.mp4",
+      "width": 1280,
+      "height": 960,
+      "images": [
+        {
+          "src": "/assets/work/notiman/source-01.png",
+          "thumbnail": "/assets/work/notiman/thumb-01.webp",
+          "width": 2880,
+          "height": 2048
+        },
+        {
+          "src": "/assets/work/notiman/source-02.png",
+          "thumbnail": "/assets/work/notiman/thumb-02.webp",
+          "width": 2880,
+          "height": 2048
+        },
+        {
+          "src": "/assets/work/notiman/source-03.png",
+          "thumbnail": "/assets/work/notiman/thumb-03.webp",
+          "width": 2880,
+          "height": 2048
+        }
+      ],
+      "featured": true,
+      "facts": {
+        "problem": {
+          "fa": "سازمان‌دهی ساخت دستیار هوشمند، منابع دانش و کانال‌های ارتباطی در یک فضای مدیریتی.",
+          "en": "Organizing assistant setup, knowledge sources and communication channels within a management workspace."
+        },
+        "observations": [
+          {
+            "fa": "منابع دانش، کانال‌ها و فضای گفت‌وگو در بخش‌های مشخص ناوبری سازمان‌دهی شده‌اند.",
+            "en": "Knowledge sources, channels and the conversation workspace are organized into distinct navigation areas."
+          },
+          {
+            "fa": "کارت‌های وضعیت و اطلاعات مکالمه در نمای داشبورد کنار یکدیگر قرار دارند.",
+            "en": "Status cards and conversation information are grouped within the dashboard."
+          }
+        ],
+        "status": {
+          "fa": "خروجی طراحی رابط محصول.",
+          "en": "Product interface design presentation."
+        },
+        "evidence": [
+          "Figma source exports"
+        ]
+      },
+      "sourceUrls": [
+        "https://www.figma.com/design/bezd4Rp1tRvhBHKJmH51FL/?node-id=122-2",
+        "https://www.figma.com/design/bezd4Rp1tRvhBHKJmH51FL/?node-id=568-1624",
+        "https://www.figma.com/design/bezd4Rp1tRvhBHKJmH51FL/?node-id=655-2278"
+      ],
+      "cover": "/assets/work/notiman/source-01.png",
+      "coverWidth": 2880,
+      "coverHeight": 2048
+    },
+    {
+      "id": "operator-panel",
+      "nameEn": "Operator Panel",
+      "nameFa": "پنل اپراتور",
+      "typeEn": "Call-management experience design",
+      "typeFa": "طراحی تجربهٔ مدیریت تماس",
+      "descriptionEn": "Desktop interface design for Operator Panel, focusing on the dialer, contacts and access to call controls across the product.",
+      "descriptionFa": "طراحی رابط دسکتاپ پنل اپراتور با تمرکز بر شماره‌گیر، مخاطبان و دسترسی به کنترل تماس در بخش‌های مختلف محصول.",
+      "kind": "design_screen_sequence",
+      "image": "/assets/work/operator-panel/poster.jpg",
+      "video": "/assets/work/operator-panel/preview.mp4",
+      "width": 1280,
+      "height": 960,
+      "images": [
+        {
+          "src": "/assets/work/operator-panel/source-01.png",
+          "thumbnail": "/assets/work/operator-panel/thumb-01.webp",
+          "width": 1440,
+          "height": 1075
+        },
+        {
+          "src": "/assets/work/operator-panel/source-02.png",
+          "thumbnail": "/assets/work/operator-panel/thumb-02.webp",
+          "width": 1440,
+          "height": 1024
+        }
+      ],
+      "featured": true,
+      "role": {
+        "fa": "طراحی تجربه و رابط دسکتاپ و موبایل، همراه با همکاری با تیم توسعه.",
+        "en": "Desktop and mobile experience and interface design, in collaboration with the development team."
+      },
+      "facts": {
+        "problem": {
+          "fa": "سازمان‌دهی مدیریت تماس روزانه و حفظ دسترسی به کنترل تماس در بخش‌های مختلف پنل.",
+          "en": "Structuring daily call management and maintaining access to call controls throughout the workspace."
+        },
+        "observations": [
+          {
+            "fa": "پنل شناور تلفن، کنترل تماس را هنگام جابه‌جایی میان صفحات در دسترس نگه می‌دارد.",
+            "en": "A floating phone panel keeps call controls accessible while navigating between pages."
+          },
+          {
+            "fa": "ساختار شماره‌گیر و ناوبری موبایل متناسب با محدودیت فضای صفحه طراحی شده است.",
+            "en": "The mobile dialer and navigation are structured around the available screen space."
+          }
+        ],
+        "status": {
+          "fa": "محصول منتشرشده.",
+          "en": "Released product."
+        },
+        "evidence": [
+          "Figma CV 9:6,13:9",
+          "Operator Panel case-study draft; source code and real design exports"
+        ]
+      },
+      "sourceUrls": [
+        "https://www.figma.com/design/A7coK8BF2Ezv0iRz8pIwi9/?node-id=10323-9635",
+        "https://www.figma.com/design/A7coK8BF2Ezv0iRz8pIwi9/?node-id=10323-10992"
+      ],
+      "cover": "/assets/work/operator-panel/source-02.png",
+      "coverWidth": 1440,
+      "coverHeight": 1024,
+      "website": {
+        "url": "https://hostedpbx.ir/",
+        "kind": "application"
+      }
+    },
+    {
+      "id": "chatyar",
+      "nameEn": "ChatYar",
+      "nameFa": "چت‌یار",
+      "typeEn": "Product website design",
+      "typeFa": "طراحی وب‌سایت معرفی محصول",
+      "descriptionEn": "The design of the ChatYar product introduction page, including its content structure and visual interface.",
+      "descriptionFa": "طراحی صفحهٔ معرفی چت‌یار با ساختار محتوا و رابط بصری وب‌سایت محصول.",
+      "kind": "design_scroll",
+      "image": "/assets/work/chatyar/poster.jpg",
+      "video": "/assets/work/chatyar/preview.mp4",
+      "width": 1280,
+      "height": 800,
+      "images": [
+        {
+          "src": "/assets/work/chatyar/source-01.png",
+          "thumbnail": "/assets/work/chatyar/thumb-01.webp",
+          "width": 1440,
+          "height": 5958
+        }
+      ],
+      "featured": false,
+      "facts": null,
+      "sourceUrls": [
+        "https://www.figma.com/design/Oot7H7YHtM8KcpD1pZdYQT/?node-id=36-34"
+      ],
+      "cover": "/assets/work/chatyar/source-01.png",
+      "coverWidth": 1440,
+      "coverHeight": 5958,
+      "roleDraft": {
+        "fa": "طراحی رابط وب‌سایت معرفی چت‌یار و سازمان‌دهی محتوای معرفی محصول و قابلیت‌های آن.",
+        "en": "Interface design and content organization for the ChatYar product website."
+      },
+      "statusDraft": {
+        "fa": "نمونهٔ طراحی؛ وضعیت پیاده‌سازی و انتشار هنوز تأیید نشده است.",
+        "en": "Design presentation; implementation and release status have not yet been confirmed."
+      },
+      "website": {
+        "url": "https://chatyar.ir/",
+        "kind": "website"
+      }
+    },
+    {
+      "id": "simotel-lite",
+      "nameEn": "Simotel Lite",
+      "nameFa": "سیموتل لایت",
+      "typeEn": "Telephony workspace interface design",
+      "typeFa": "طراحی رابط مرکز تلفن",
+      "descriptionEn": "Interface design for Simotel Lite, covering teammates, connection states and call timelines.",
+      "descriptionFa": "طراحی رابط سیموتل لایت برای مرور همکاران، مشاهدهٔ وضعیت ارتباط و بررسی مسیر زمانی تماس.",
+      "kind": "design_screen_sequence",
+      "image": "/assets/work/simotel-lite/poster.jpg",
+      "video": "/assets/work/simotel-lite/preview.mp4",
+      "width": 1280,
+      "height": 960,
+      "images": [
+        {
+          "src": "/assets/work/simotel-lite/source-01.png",
+          "thumbnail": "/assets/work/simotel-lite/thumb-01.webp",
+          "width": 1440,
+          "height": 1024
+        },
+        {
+          "src": "/assets/work/simotel-lite/source-02.png",
+          "thumbnail": "/assets/work/simotel-lite/thumb-02.webp",
+          "width": 1440,
+          "height": 1126
+        }
+      ],
+      "featured": true,
+      "role": {
+        "fa": "مشارکت در طراحی سیموتل لایت.",
+        "en": "Contribution to the design of Simotel Lite."
+      },
+      "facts": {
+        "problem": {
+          "fa": "ارائهٔ اطلاعات همکاران، وضعیت ارتباط و مسیر زمانی تماس در فضای کاری مرکز تلفن.",
+          "en": "Presenting teammates, connection states and call timelines within a telephony workspace."
+        },
+        "observations": [
+          {
+            "fa": "فهرست همکاران و وضعیت ارتباط آن‌ها در نمای اصلی ارائه شده است.",
+            "en": "The primary view presents the teammate list and their connection states."
+          },
+          {
+            "fa": "اطلاعات تماس در قالب یک توالی زمانی سازمان‌دهی شده است.",
+            "en": "Call information is organized into a chronological sequence."
+          }
+        ],
+        "status": {
+          "fa": "طراحی تکمیل‌شده.",
+          "en": "Design completed."
+        },
+        "evidence": [
+          "Figma CV 9:6,13:9",
+          "Figma source exports"
+        ]
+      },
+      "sourceUrls": [
+        "https://www.figma.com/design/A7coK8BF2Ezv0iRz8pIwi9/?node-id=8356-6563",
+        "https://www.figma.com/design/A7coK8BF2Ezv0iRz8pIwi9/?node-id=8472-131"
+      ],
+      "cover": "/assets/work/simotel-lite/source-01.png",
+      "coverWidth": 1440,
+      "coverHeight": 1024,
+      "website": {
+        "url": "https://hostedpbx.ir/",
+        "kind": "application"
+      }
+    },
+    {
+      "id": "dadmatech",
+      "nameEn": "Dadmatech",
+      "nameFa": "دادماتک",
+      "typeEn": "AI services website design",
+      "typeFa": "طراحی وب‌سایت خدمات هوش مصنوعی",
+      "descriptionEn": "Website design for Dadmatech, organizing AI services, solutions and application areas within a coherent page structure.",
+      "descriptionFa": "طراحی وب‌سایت دادماتک برای معرفی خدمات، راهکارها و حوزه‌های کاربرد هوش مصنوعی در ساختاری منسجم.",
+      "kind": "design_scroll",
+      "image": "/motion/dadmatech-60-poster.jpg",
+      "video": "/motion/dadmatech-60.mp4",
+      "width": 1280,
+      "height": 800,
+      "images": [
+        {
+          "src": "/assets/work/dadmatech/source-01.png",
+          "thumbnail": "/assets/work/dadmatech/thumb-01.webp",
+          "width": 1440,
+          "height": 7244
+        }
+      ],
+      "featured": true,
+      "role": {
+        "fa": "طراحی وب‌سایت در قالب همکاری پروژه‌ای.",
+        "en": "Website design through a freelance engagement."
+      },
+      "facts": {
+        "problem": {
+          "fa": "معرفی خدمات هوش مصنوعی با تفکیک راهکارها، قابلیت‌ها، حوزه‌های کاربرد و مسیر ارتباط.",
+          "en": "Presenting AI services through distinct solutions, capabilities, application areas and contact paths."
+        },
+        "observations": [
+          {
+            "fa": "راهکارها، موتورهای هوشمند و آزمایشگاه در بخش‌های مجزا معرفی شده‌اند.",
+            "en": "Solutions, AI engines and the laboratory are introduced in separate sections."
+          },
+          {
+            "fa": "مسیر ارتباط با مجموعه پس از معرفی خدمات نیز در دسترس قرار دارد.",
+            "en": "A contact path is also available after the services overview."
+          }
+        ],
+        "status": {
+          "fa": "خروجی طراحی وب‌سایت.",
+          "en": "Website design presentation."
+        },
+        "evidence": [
+          "Figma CV 11:11",
+          "Figma source export"
+        ]
+      },
+      "sourceUrls": [
+        "https://www.figma.com/design/uVSWZlsbjTXmnfTvwBe6EG/?node-id=23-84"
+      ],
+      "pilot": true,
+      "cover": "/assets/work/dadmatech/source-01.png",
+      "coverWidth": 1440,
+      "coverHeight": 7244,
+      "website": {
+        "url": "https://dadmatech.ir/",
+        "kind": "website"
+      }
+    },
+    {
+      "id": "helpical-knowledge-landing",
+      "nameEn": "Helpical Knowledge Website",
+      "nameFa": "وب‌سایت پایگاه دانش هلپیکال",
+      "typeEn": "Knowledge-base website design",
+      "typeFa": "طراحی وب‌سایت معرفی پایگاه دانش",
+      "descriptionEn": "The design of the Helpical knowledge-base introduction page, focusing on content structure and product presentation.",
+      "descriptionFa": "طراحی صفحهٔ معرفی پایگاه دانش هلپیکال با تمرکز بر ساختار محتوا و ارائهٔ محصول.",
+      "kind": "design_scroll",
+      "image": "/assets/work/helpical-knowledge-landing/poster.jpg",
+      "video": "/assets/work/helpical-knowledge-landing/preview.mp4",
+      "width": 1280,
+      "height": 800,
+      "images": [
+        {
+          "src": "/assets/work/helpical-knowledge-landing/source-01.png",
+          "thumbnail": "/assets/work/helpical-knowledge-landing/thumb-01.webp",
+          "width": 1440,
+          "height": 4185
+        }
+      ],
+      "featured": false,
+      "facts": null,
+      "sourceUrls": [
+        "https://www.figma.com/design/ihroHse6MbJCnKpIdKidnq/?node-id=239-6992"
+      ],
+      "cover": "/assets/work/helpical-knowledge-landing/source-01.png",
+      "coverWidth": 1440,
+      "coverHeight": 4185,
+      "roleDraft": {
+        "fa": "طراحی رابط صفحهٔ معرفی پایگاه دانش و ارائهٔ ساختار و قابلیت‌های محصول.",
+        "en": "Interface design for the knowledge-base landing page and presentation of its structure and capabilities."
+      },
+      "statusDraft": {
+        "fa": "نمونهٔ طراحی؛ وضعیت پیاده‌سازی و انتشار هنوز تأیید نشده است.",
+        "en": "Design presentation; implementation and release status have not yet been confirmed."
+      },
+      "website": {
+        "url": "https://helpical.com/",
+        "kind": "website"
+      }
+    },
+    {
+      "id": "simotel-wizard",
+      "nameEn": "Simotel Setup",
+      "nameFa": "راه‌اندازی سیموتل",
+      "typeEn": "Setup flow design",
+      "typeFa": "طراحی فرایند راه‌اندازی",
+      "descriptionEn": "Interface design for the Simotel setup flow and the sequence of actions involved in initial configuration.",
+      "descriptionFa": "طراحی رابط مراحل راه‌اندازی سیموتل و توالی اقدام‌های مرتبط با فرایند تنظیم اولیه.",
+      "kind": "design_screen_sequence",
+      "image": "/assets/work/simotel-wizard/poster.jpg",
+      "video": "/assets/work/simotel-wizard/preview.mp4",
+      "width": 1280,
+      "height": 960,
+      "images": [
+        {
+          "src": "/assets/work/simotel-wizard/source-01.png",
+          "thumbnail": "/assets/work/simotel-wizard/thumb-01.webp",
+          "width": 4320,
+          "height": 2898
+        },
+        {
+          "src": "/assets/work/simotel-wizard/source-02.png",
+          "thumbnail": "/assets/work/simotel-wizard/thumb-02.webp",
+          "width": 4320,
+          "height": 2898
+        },
+        {
+          "src": "/assets/work/simotel-wizard/source-03.png",
+          "thumbnail": "/assets/work/simotel-wizard/thumb-03.webp",
+          "width": 4320,
+          "height": 2898
+        },
+        {
+          "src": "/assets/work/simotel-wizard/source-04.png",
+          "thumbnail": "/assets/work/simotel-wizard/thumb-04.webp",
+          "width": 4320,
+          "height": 2898
+        }
+      ],
+      "featured": false,
+      "facts": null,
+      "sourceUrls": [
+        "https://www.figma.com/design/A7coK8BF2Ezv0iRz8pIwi9/?node-id=10965-26391",
+        "https://www.figma.com/design/A7coK8BF2Ezv0iRz8pIwi9/?node-id=10965-27983",
+        "https://www.figma.com/design/A7coK8BF2Ezv0iRz8pIwi9/?node-id=10965-27262",
+        "https://www.figma.com/design/A7coK8BF2Ezv0iRz8pIwi9/?node-id=10965-30048"
+      ],
+      "cover": "/assets/work/simotel-wizard/source-01.png",
+      "coverWidth": 4320,
+      "coverHeight": 2898,
+      "roleDraft": {
+        "fa": "طراحی رابط مراحل راه‌اندازی سیموتل و نمایش مسیر تنظیمات، راهنما و پایان فرایند.",
+        "en": "Interface design for the Simotel setup steps, including configuration, guidance and completion screens."
+      },
+      "statusDraft": {
+        "fa": "نمونهٔ طراحی؛ وضعیت پیاده‌سازی و انتشار هنوز تأیید نشده است.",
+        "en": "Design presentation; implementation and release status have not yet been confirmed."
+      },
+      "website": {
+        "url": "https://hostedpbx.ir/",
+        "kind": "application"
+      }
+    },
+    {
+      "id": "simcartel-mobile",
+      "nameEn": "Simcartel",
+      "nameFa": "سیم‌کارتل",
+      "typeEn": "Vehicle-tracking application design",
+      "typeFa": "طراحی اپلیکیشن ردیابی خودرو",
+      "descriptionEn": "Mobile interface design for Simcartel, presenting vehicle location and related reports.",
+      "descriptionFa": "طراحی رابط موبایل سیم‌کارتل برای نمایش موقعیت خودرو و مرور گزارش‌های مرتبط.",
+      "kind": "design_screen_sequence",
+      "image": "/assets/work/simcartel-mobile/poster.jpg",
+      "video": "/assets/work/simcartel-mobile/preview.mp4",
+      "width": 432,
+      "height": 920,
+      "images": [
+        {
+          "src": "/assets/work/simcartel-mobile/source-01.png",
+          "thumbnail": "/assets/work/simcartel-mobile/thumb-01.webp",
+          "width": 390,
+          "height": 844
+        },
+        {
+          "src": "/assets/work/simcartel-mobile/source-02.png",
+          "thumbnail": "/assets/work/simcartel-mobile/thumb-02.webp",
+          "width": 390,
+          "height": 844
+        },
+        {
+          "src": "/assets/work/simcartel-mobile/source-03.png",
+          "thumbnail": "/assets/work/simcartel-mobile/thumb-03.webp",
+          "width": 390,
+          "height": 1030
+        },
+        {
+          "src": "/assets/work/simcartel-mobile/source-04.png",
+          "thumbnail": "/assets/work/simcartel-mobile/thumb-04.webp",
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "featured": false,
+      "facts": null,
+      "sourceUrls": [
+        "https://www.figma.com/design/klwWv2wWgMCQHdnGUMQ9C8/?node-id=508-2656",
+        "https://www.figma.com/design/klwWv2wWgMCQHdnGUMQ9C8/?node-id=508-4058",
+        "https://www.figma.com/design/klwWv2wWgMCQHdnGUMQ9C8/?node-id=1396-4506",
+        "https://www.figma.com/design/klwWv2wWgMCQHdnGUMQ9C8/?node-id=3123-3648"
+      ],
+      "cover": "/assets/work/simcartel-mobile/source-01.png",
+      "coverWidth": 390,
+      "coverHeight": 844,
+      "roleDraft": {
+        "fa": "طراحی رابط موبایل ردیابی خودرو، شامل نماهای نقشه، کنترل از راه دور و گزارش‌ها.",
+        "en": "Mobile interface design for vehicle tracking, including map, remote-control and reporting views."
+      },
+      "statusDraft": {
+        "fa": "نمونهٔ طراحی؛ وضعیت پیاده‌سازی و انتشار هنوز تأیید نشده است.",
+        "en": "Design presentation; implementation and release status have not yet been confirmed."
+      }
+    },
+    {
+      "id": "helpical-knowledge",
+      "nameEn": "Helpical Knowledge",
+      "nameFa": "پایگاه دانش هلپیکال",
+      "typeEn": "Knowledge-base management interface design",
+      "typeFa": "طراحی رابط مدیریت پایگاه دانش",
+      "descriptionEn": "Interface design for the Helpical knowledge-base workspace, organizing information and related actions.",
+      "descriptionFa": "طراحی رابط مدیریت پایگاه دانش هلپیکال با سازمان‌دهی اطلاعات و اقدام‌های مرتبط در یک فضای کاری.",
+      "kind": "design_screen_sequence",
+      "image": "/assets/work/helpical-knowledge/poster.jpg",
+      "video": "/assets/work/helpical-knowledge/preview.mp4",
+      "width": 1280,
+      "height": 960,
+      "images": [
+        {
+          "src": "/assets/work/helpical-knowledge/source-01.png",
+          "thumbnail": "/assets/work/helpical-knowledge/thumb-01.webp",
+          "width": 1441,
+          "height": 867
+        },
+        {
+          "src": "/assets/work/helpical-knowledge/source-02.png",
+          "thumbnail": "/assets/work/helpical-knowledge/thumb-02.webp",
+          "width": 1441,
+          "height": 868
+        },
+        {
+          "src": "/assets/work/helpical-knowledge/source-03.png",
+          "thumbnail": "/assets/work/helpical-knowledge/thumb-03.webp",
+          "width": 1441,
+          "height": 868
+        },
+        {
+          "src": "/assets/work/helpical-knowledge/source-04.png",
+          "thumbnail": "/assets/work/helpical-knowledge/thumb-04.webp",
+          "width": 1441,
+          "height": 868
+        }
+      ],
+      "featured": false,
+      "facts": null,
+      "sourceUrls": [
+        "https://www.figma.com/design/0PfBoBahZ691uCheWvR1WT/?node-id=244-2505",
+        "https://www.figma.com/design/0PfBoBahZ691uCheWvR1WT/?node-id=244-2505",
+        "https://www.figma.com/design/0PfBoBahZ691uCheWvR1WT/?node-id=244-2505",
+        "https://www.figma.com/design/0PfBoBahZ691uCheWvR1WT/?node-id=244-2505"
+      ],
+      "cover": "/assets/work/helpical-knowledge/source-01.png",
+      "coverWidth": 1441,
+      "coverHeight": 867,
+      "roleDraft": {
+        "fa": "طراحی رابط بخش مدیریت پایگاه دانش و سازمان‌دهی نماهای مرتبط با محتوای آن.",
+        "en": "Interface design for the knowledge-management area and organization of its content views."
+      },
+      "statusDraft": {
+        "fa": "نمونهٔ طراحی؛ وضعیت پیاده‌سازی و انتشار هنوز تأیید نشده است.",
+        "en": "Design presentation; implementation and release status have not yet been confirmed."
+      },
+      "website": {
+        "url": "https://helpical.com/",
+        "kind": "website"
+      }
+    },
+    {
+      "id": "operator-mobile",
+      "nameEn": "Operator Mobile",
+      "nameFa": "اپراتور موبایل",
+      "typeEn": "Mobile call-management experience design",
+      "typeFa": "طراحی تجربهٔ تماس در موبایل",
+      "descriptionEn": "Interface design for Operator Mobile, covering the dialer, contacts and call history on smaller screens.",
+      "descriptionFa": "طراحی رابط اپراتور موبایل برای دسترسی به شماره‌گیر، مخاطبان و سابقهٔ تماس در صفحه‌نمایش کوچک.",
+      "kind": "design_screen_sequence",
+      "image": "/motion/operator-mobile-60-poster.jpg",
+      "video": "/motion/operator-mobile-60.mp4",
+      "width": 394,
+      "height": 852,
+      "images": [
+        {
+          "src": "/assets/work/operator-mobile/source-01.png",
+          "thumbnail": "/assets/work/operator-mobile/thumb-01.webp",
+          "width": 422,
+          "height": 873
+        },
+        {
+          "src": "/assets/work/operator-mobile/source-02.png",
+          "thumbnail": "/assets/work/operator-mobile/thumb-02.webp",
+          "width": 422,
+          "height": 870
+        },
+        {
+          "src": "/assets/work/operator-mobile/source-03.png",
+          "thumbnail": "/assets/work/operator-mobile/thumb-03.webp",
+          "width": 422,
+          "height": 867
+        }
+      ],
+      "featured": false,
+      "facts": null,
+      "sourceUrls": [
+        "https://www.figma.com/design/A7coK8BF2Ezv0iRz8pIwi9/?node-id=14222-12528",
+        "https://www.figma.com/design/A7coK8BF2Ezv0iRz8pIwi9/?node-id=14222-12732",
+        "https://www.figma.com/design/A7coK8BF2Ezv0iRz8pIwi9/?node-id=14222-13418"
+      ],
+      "pilot": true,
+      "cover": "/assets/work/operator-mobile/source-01.png",
+      "coverWidth": 422,
+      "coverHeight": 873,
+      "roleDraft": {
+        "fa": "طراحی رابط موبایل مدیریت تماس و دسترسی به کنترل‌های تماس متناسب با نمایشگر کوچک.",
+        "en": "Mobile call-management interface design, adapting access to call controls to a small screen."
+      },
+      "statusDraft": {
+        "fa": "نمونهٔ طراحی؛ وضعیت پیاده‌سازی و انتشار هنوز تأیید نشده است.",
+        "en": "Design presentation; implementation and release status have not yet been confirmed."
+      },
+      "website": {
+        "url": "https://hostedpbx.ir/",
+        "kind": "application"
+      }
+    },
+    {
+      "id": "helpical-customer",
+      "nameEn": "Helpical Customer Panel",
+      "nameFa": "پنل مشتریان هلپیکال",
+      "typeEn": "Customer management panel design",
+      "typeFa": "طراحی پنل مدیریت مشتریان",
+      "descriptionEn": "The design of the Helpical customer panel, organizing customer information and management actions.",
+      "descriptionFa": "طراحی پنل مشتریان هلپیکال برای سازمان‌دهی اطلاعات مشتریان و اقدام‌های مرتبط با مدیریت آن‌ها.",
+      "kind": "design_screen_sequence",
+      "image": "/assets/work/helpical-customer/poster.jpg",
+      "video": "/assets/work/helpical-customer/preview.mp4",
+      "width": 1280,
+      "height": 960,
+      "images": [
+        {
+          "src": "/assets/work/helpical-customer/source-01.png",
+          "thumbnail": "/assets/work/helpical-customer/thumb-01.webp",
+          "width": 1440,
+          "height": 1059
+        },
+        {
+          "src": "/assets/work/helpical-customer/source-02.png",
+          "thumbnail": "/assets/work/helpical-customer/thumb-02.webp",
+          "width": 1440,
+          "height": 867
+        },
+        {
+          "src": "/assets/work/helpical-customer/source-03.png",
+          "thumbnail": "/assets/work/helpical-customer/thumb-03.webp",
+          "width": 1440,
+          "height": 1290
+        },
+        {
+          "src": "/assets/work/helpical-customer/source-04.png",
+          "thumbnail": "/assets/work/helpical-customer/thumb-04.webp",
+          "width": 1440,
+          "height": 1009
+        }
+      ],
+      "featured": false,
+      "facts": null,
+      "sourceUrls": [
+        "https://www.figma.com/design/0PfBoBahZ691uCheWvR1WT/?node-id=202-15413",
+        "https://www.figma.com/design/0PfBoBahZ691uCheWvR1WT/?node-id=202-15413",
+        "https://www.figma.com/design/0PfBoBahZ691uCheWvR1WT/?node-id=202-15413",
+        "https://www.figma.com/design/0PfBoBahZ691uCheWvR1WT/?node-id=202-15413"
+      ],
+      "cover": "/assets/work/helpical-customer/source-01.png",
+      "coverWidth": 1440,
+      "coverHeight": 1059,
+      "roleDraft": {
+        "fa": "طراحی رابط پنل مشتریان هلپیکال و سازمان‌دهی بخش‌ها و اطلاعات نمایش‌داده‌شده در پنل.",
+        "en": "Interface design for the Helpical customer panel and organization of its sections and information."
+      },
+      "statusDraft": {
+        "fa": "نمونهٔ طراحی؛ وضعیت پیاده‌سازی و انتشار هنوز تأیید نشده است.",
+        "en": "Design presentation; implementation and release status have not yet been confirmed."
+      },
+      "website": {
+        "url": "https://helpical.com/",
+        "kind": "website"
+      }
+    },
+    {
+      "id": "yarabot-website",
+      "nameEn": "Yarabot",
+      "nameFa": "یارابات",
+      "typeEn": "AI assistant website design",
+      "typeFa": "طراحی وب‌سایت دستیار هوشمند",
+      "descriptionEn": "Website design for YaraBot, structuring the introduction of the AI assistant and its capabilities.",
+      "descriptionFa": "طراحی وب‌سایت یارابات با ساختاری برای معرفی دستیار هوشمند و ارائهٔ قابلیت‌های محصول.",
+      "kind": "design_scroll",
+      "image": "/assets/work/yarabot-website/poster.jpg",
+      "video": "/assets/work/yarabot-website/preview.mp4",
+      "width": 1280,
+      "height": 800,
+      "images": [
+        {
+          "src": "/assets/work/yarabot-website/source-01.png",
+          "thumbnail": "/assets/work/yarabot-website/thumb-01.webp",
+          "width": 1440,
+          "height": 6771
+        }
+      ],
+      "featured": false,
+      "facts": null,
+      "sourceUrls": [
+        "https://www.figma.com/design/rncZvfymz5IoczC72LD8fQ/?node-id=1424-11419"
+      ],
+      "cover": "/assets/work/yarabot-website/source-01.png",
+      "coverWidth": 1440,
+      "coverHeight": 6771,
+      "roleDraft": {
+        "fa": "طراحی رابط وب‌سایت معرفی یارابات، برای ارائهٔ محصول و قابلیت‌های دستیار هوشمند.",
+        "en": "Interface design for the Yarabot website, presenting the product and its AI-assistant capabilities."
+      },
+      "statusDraft": {
+        "fa": "نمونهٔ طراحی؛ وضعیت پیاده‌سازی و انتشار هنوز تأیید نشده است.",
+        "en": "Design presentation; implementation and release status have not yet been confirmed."
+      }
+    },
+    {
+      "id": "nasim-hub",
+      "nameEn": "Nasim Hub",
+      "nameFa": "نسیم هاب",
+      "typeEn": "Workspace dashboard design",
+      "typeFa": "طراحی داشبورد فضای کار",
+      "descriptionEn": "Dashboard design for Nasim Hub, presenting workspace information and sections within a shared view.",
+      "descriptionFa": "طراحی داشبورد نسیم هاب برای ارائهٔ اطلاعات و بخش‌های فضای کار در یک نمای مشترک.",
+      "role": {
+        "fa": "طراحی محصول، رابط و تجربهٔ کاربری را به‌تنهایی بر عهده داشتم. خلاصهٔ وضعیت، سفارش‌های اخیر و تیکت‌های پشتیبانی را در یک نمای مشترک قرار دادم.",
+        "en": "I was the sole product and UI/UX designer. I brought status summaries, recent orders and support tickets together in one view."
+      },
+      "kind": "design_screen_sequence",
+      "image": "/assets/work/nasim-hub/poster.jpg",
+      "video": "/assets/work/nasim-hub/preview.mp4",
+      "width": 1280,
+      "height": 960,
+      "images": [
+        {
+          "src": "/assets/work/nasim-hub/source-01.png",
+          "thumbnail": "/assets/work/nasim-hub/thumb-01.webp",
+          "width": 1440,
+          "height": 1268
+        },
+        {
+          "src": "/assets/work/nasim-hub/source-02.png",
+          "thumbnail": "/assets/work/nasim-hub/thumb-02.webp",
+          "width": 1440,
+          "height": 1024
+        },
+        {
+          "src": "/assets/work/nasim-hub/source-03.png",
+          "thumbnail": "/assets/work/nasim-hub/thumb-03.webp",
+          "width": 1440,
+          "height": 972
+        }
+      ],
+      "featured": false,
+      "facts": null,
+      "sourceUrls": [
+        "https://www.figma.com/design/KDt4Rn12Gf7D6wZ7LvcQ5c/?node-id=904-2782",
+        "https://www.figma.com/design/KDt4Rn12Gf7D6wZ7LvcQ5c/?node-id=2771-32766",
+        "https://www.figma.com/design/KDt4Rn12Gf7D6wZ7LvcQ5c/?node-id=3205-23842"
+      ],
+      "cover": "/assets/work/nasim-hub/source-01.png",
+      "coverWidth": 1440,
+      "coverHeight": 1268,
+      "statusDraft": {
+        "fa": "نمونهٔ طراحی؛ وضعیت پیاده‌سازی و انتشار هنوز تأیید نشده است.",
+        "en": "Design presentation; implementation and release status have not yet been confirmed."
+      }
+    },
+    {
+      "id": "simotel-admin",
+      "nameEn": "Simotel Admin",
+      "nameFa": "مدیریت سیموتل",
+      "typeEn": "Telephony administration interface design",
+      "typeFa": "طراحی پنل مدیریت مرکز تلفن",
+      "descriptionEn": "Administration interface design for Simotel, focusing on the information structure and management areas of the telephony system.",
+      "descriptionFa": "طراحی رابط مدیریت سیموتل با تمرکز بر سازمان‌دهی اطلاعات و بخش‌های مدیریتی مرکز تلفن.",
+      "kind": "design_screen_sequence",
+      "image": "/assets/work/simotel-admin/poster.jpg",
+      "video": "/assets/work/simotel-admin/preview.mp4",
+      "width": 1280,
+      "height": 960,
+      "images": [
+        {
+          "src": "/assets/work/simotel-admin/source-01.png",
+          "thumbnail": "/assets/work/simotel-admin/thumb-01.webp",
+          "width": 4320,
+          "height": 3072
+        },
+        {
+          "src": "/assets/work/simotel-admin/source-02.png",
+          "thumbnail": "/assets/work/simotel-admin/thumb-02.webp",
+          "width": 4320,
+          "height": 3072
+        }
+      ],
+      "featured": false,
+      "facts": null,
+      "sourceUrls": [],
+      "cover": "/assets/work/simotel-admin/source-01.png",
+      "coverWidth": 4320,
+      "coverHeight": 3072,
+      "roleDraft": {
+        "fa": "طراحی رابط مدیریت مرکز تلفن و سازمان‌دهی تنظیمات و اطلاعات مدیریتی سیموتل.",
+        "en": "Interface design for telephony administration and organization of Simotel settings and management information."
+      },
+      "statusDraft": {
+        "fa": "نمونهٔ طراحی؛ وضعیت پیاده‌سازی و انتشار هنوز تأیید نشده است.",
+        "en": "Design presentation; implementation and release status have not yet been confirmed."
+      },
+      "website": {
+        "url": "https://hostedpbx.ir/",
+        "kind": "application"
+      }
+    },
+    {
+      "id": "buyar",
+      "nameEn": "Buyar",
+      "nameFa": "خریدیار",
+      "typeEn": "Shopping assistant landing page design",
+      "typeFa": "طراحی صفحهٔ معرفی دستیار خرید",
+      "descriptionEn": "Landing page design for Buyar, introducing the shopping assistant and presenting product information.",
+      "descriptionFa": "طراحی صفحهٔ فرود خریدیار برای معرفی دستیار خرید و ارائهٔ محتوای محصول.",
+      "kind": "design_scroll",
+      "image": "/assets/work/buyar/poster.jpg",
+      "video": "/assets/work/buyar/preview.mp4",
+      "width": 1280,
+      "height": 800,
+      "images": [
+        {
+          "src": "/assets/work/buyar/source-01.png",
+          "thumbnail": "/assets/work/buyar/thumb-01.webp",
+          "width": 1440,
+          "height": 3737
+        }
+      ],
+      "featured": false,
+      "facts": null,
+      "sourceUrls": [
+        "https://www.figma.com/design/ihroHse6MbJCnKpIdKidnq/?node-id=705-2099"
+      ],
+      "cover": "/assets/work/buyar/source-01.png",
+      "coverWidth": 1440,
+      "coverHeight": 3737,
+      "roleDraft": {
+        "fa": "طراحی رابط صفحهٔ معرفی دستیار خرید و سازمان‌دهی محتوای معرفی محصول.",
+        "en": "Interface design and content organization for the shopping-assistant landing page."
+      },
+      "statusDraft": {
+        "fa": "نمونهٔ طراحی؛ وضعیت پیاده‌سازی و انتشار هنوز تأیید نشده است.",
+        "en": "Design presentation; implementation and release status have not yet been confirmed."
+      }
+    },
+    {
+      "id": "helpical-ticketing",
+      "nameEn": "Helpical Ticketing",
+      "nameFa": "تیکتینگ هلپیکال",
+      "typeEn": "Ticket management interface design",
+      "typeFa": "طراحی رابط مدیریت تیکت",
+      "descriptionEn": "Interface design for Helpical Ticketing, focusing on information structure and support ticket management flows.",
+      "descriptionFa": "طراحی رابط تیکتینگ هلپیکال با تمرکز بر ساختار اطلاعات و مسیر مدیریت تیکت‌های پشتیبانی.",
+      "kind": "design_screen_sequence",
+      "image": "/assets/work/helpical-ticketing/poster.jpg",
+      "video": "/assets/work/helpical-ticketing/preview.mp4",
+      "width": 1280,
+      "height": 960,
+      "images": [
+        {
+          "src": "/assets/work/helpical-ticketing/source-01.png",
+          "thumbnail": "/assets/work/helpical-ticketing/thumb-01.webp",
+          "width": 1366,
+          "height": 1116
+        },
+        {
+          "src": "/assets/work/helpical-ticketing/source-02.png",
+          "thumbnail": "/assets/work/helpical-ticketing/thumb-02.webp",
+          "width": 1366,
+          "height": 1702
+        },
+        {
+          "src": "/assets/work/helpical-ticketing/source-03.png",
+          "thumbnail": "/assets/work/helpical-ticketing/thumb-03.webp",
+          "width": 1366,
+          "height": 1689
+        }
+      ],
+      "featured": false,
+      "facts": null,
+      "sourceUrls": [
+        "https://www.figma.com/design/0PfBoBahZ691uCheWvR1WT/?node-id=244-2438",
+        "https://www.figma.com/design/0PfBoBahZ691uCheWvR1WT/?node-id=244-2438",
+        "https://www.figma.com/design/0PfBoBahZ691uCheWvR1WT/?node-id=244-2438"
+      ],
+      "cover": "/assets/work/helpical-ticketing/source-01.png",
+      "coverWidth": 1366,
+      "coverHeight": 1116,
+      "roleDraft": {
+        "fa": "طراحی رابط سامانهٔ تیکتینگ و ارائهٔ نماهای مدیریت و پیگیری درخواست‌ها.",
+        "en": "Interface design for the ticketing system, including request-management and follow-up views."
+      },
+      "statusDraft": {
+        "fa": "نمونهٔ طراحی؛ وضعیت پیاده‌سازی و انتشار هنوز تأیید نشده است.",
+        "en": "Design presentation; implementation and release status have not yet been confirmed."
+      },
+      "website": {
+        "url": "https://helpical.com/",
+        "kind": "website"
+      }
+    },
+    {
+      "id": "helpical-legacy-landing",
+      "nameEn": "Helpical Website",
+      "nameFa": "وب‌سایت هلپیکال",
+      "typeEn": "Earlier product website design",
+      "typeFa": "طراحی پیشین وب‌سایت محصول",
+      "descriptionEn": "An earlier design of the Helpical website, covering product introduction and content presentation.",
+      "descriptionFa": "نسخهٔ پیشین طراحی وب‌سایت هلپیکال برای معرفی محصول و ارائهٔ محتوای آن.",
+      "kind": "design_scroll",
+      "image": "/assets/work/helpical-legacy-landing/poster.jpg",
+      "video": "/assets/work/helpical-legacy-landing/preview.mp4",
+      "width": 1280,
+      "height": 800,
+      "images": [
+        {
+          "src": "/assets/work/helpical-legacy-landing/source-01.png",
+          "thumbnail": "/assets/work/helpical-legacy-landing/thumb-01.webp",
+          "width": 1440,
+          "height": 4143
+        }
+      ],
+      "featured": false,
+      "facts": null,
+      "sourceUrls": [
+        "https://www.figma.com/design/inzQMyP0UzAa9kg2tIXFwC/?node-id=7-256"
+      ],
+      "cover": "/assets/work/helpical-legacy-landing/source-01.png",
+      "coverWidth": 1440,
+      "coverHeight": 4143,
+      "roleDraft": {
+        "fa": "طراحی رابط نسخهٔ قدیمی‌تر وب‌سایت هلپیکال و ساختار معرفی محصول.",
+        "en": "Interface design and product-presentation structure for an earlier Helpical website version."
+      },
+      "statusDraft": {
+        "fa": "نمونهٔ طراحی؛ وضعیت پیاده‌سازی و انتشار هنوز تأیید نشده است.",
+        "en": "Design presentation; implementation and release status have not yet been confirmed."
+      },
+      "website": {
+        "url": "https://helpical.com/",
+        "kind": "website"
+      }
+    },
+    {
+      "id": "helpical-mobile",
+      "nameEn": "Helpical Mobile",
+      "nameFa": "هلپیکال موبایل",
+      "typeEn": "Support application design",
+      "typeFa": "طراحی اپلیکیشن پشتیبانی",
+      "descriptionEn": "Mobile interface design for Helpical, including sign-in and support ticket management screens.",
+      "descriptionFa": "طراحی رابط موبایل هلپیکال با نماهای ورود به سامانه و مدیریت تیکت‌های پشتیبانی.",
+      "kind": "design_screen_sequence",
+      "image": "/assets/work/helpical-mobile/poster.jpg",
+      "video": "/assets/work/helpical-mobile/preview.mp4",
+      "width": 432,
+      "height": 920,
+      "images": [
+        {
+          "src": "/assets/work/helpical-mobile/source-01.png",
+          "thumbnail": "/assets/work/helpical-mobile/thumb-01.webp",
+          "width": 800,
+          "height": 1681
+        },
+        {
+          "src": "/assets/work/helpical-mobile/source-02.png",
+          "thumbnail": "/assets/work/helpical-mobile/thumb-02.webp",
+          "width": 800,
+          "height": 1680
+        }
+      ],
+      "featured": false,
+      "facts": null,
+      "sourceUrls": [
+        "https://www.figma.com/design/0PfBoBahZ691uCheWvR1WT/?node-id=508-2345",
+        "https://www.figma.com/design/0PfBoBahZ691uCheWvR1WT/?node-id=508-2345"
+      ],
+      "cover": "/assets/work/helpical-mobile/source-01.png",
+      "coverWidth": 800,
+      "coverHeight": 1681,
+      "roleDraft": {
+        "fa": "طراحی رابط موبایل تیکتینگ هلپیکال و ارائهٔ اطلاعات درخواست‌ها در فضای محدود صفحه.",
+        "en": "Mobile interface design for Helpical ticketing and presentation of request information on a small screen."
+      },
+      "statusDraft": {
+        "fa": "نمونهٔ طراحی؛ وضعیت پیاده‌سازی و انتشار هنوز تأیید نشده است.",
+        "en": "Design presentation; implementation and release status have not yet been confirmed."
+      },
+      "website": {
+        "url": "https://helpical.com/",
+        "kind": "website"
+      }
+    },
+    {
+      "id": "ahd-bi",
+      "nameEn": "Ahd BI",
+      "nameFa": "هوش تجاری عهد",
+      "typeEn": "Business intelligence website design",
+      "typeFa": "طراحی وب‌سایت هوش تجاری",
+      "descriptionEn": "Website design for Ahd BI, covering page structure and the visual presentation of the product.",
+      "descriptionFa": "طراحی وب‌سایت هوش تجاری عهد با ساختار صفحه و رابط بصری معرفی محصول.",
+      "kind": "design_scroll",
+      "image": "/assets/work/ahd-bi/poster.jpg",
+      "video": "/assets/work/ahd-bi/preview.mp4",
+      "width": 1280,
+      "height": 800,
+      "images": [
+        {
+          "src": "/assets/work/ahd-bi/source-01.png",
+          "thumbnail": "/assets/work/ahd-bi/thumb-01.webp",
+          "width": 1440,
+          "height": 6392
+        }
+      ],
+      "featured": false,
+      "facts": null,
+      "sourceUrls": [
+        "https://www.figma.com/design/ihroHse6MbJCnKpIdKidnq/?node-id=898-889"
+      ],
+      "cover": "/assets/work/ahd-bi/source-01.png",
+      "coverWidth": 1440,
+      "coverHeight": 6392,
+      "roleDraft": {
+        "fa": "طراحی رابط وب‌سایت معرفی خدمات هوش تجاری و سازمان‌دهی محتوای صفحه‌ها.",
+        "en": "Interface design and content organization for the business-intelligence services website."
+      },
+      "statusDraft": {
+        "fa": "نمونهٔ طراحی؛ وضعیت پیاده‌سازی و انتشار هنوز تأیید نشده است.",
+        "en": "Design presentation; implementation and release status have not yet been confirmed."
+      }
+    },
+    {
+      "id": "paschain-website",
+      "nameEn": "PASchain",
+      "nameFa": "پاسچین",
+      "typeEn": "Building identity website design",
+      "typeFa": "طراحی وب‌سایت شناسنامهٔ ساختمان",
+      "descriptionEn": "Website design for Paschain, introducing the building identity product and organizing its content.",
+      "descriptionFa": "طراحی وب‌سایت پاسچین برای معرفی محصول شناسنامهٔ ساختمان و سازمان‌دهی محتوای آن.",
+      "kind": "design_scroll",
+      "image": "/assets/work/paschain-website/poster.jpg",
+      "video": "/assets/work/paschain-website/preview.mp4",
+      "width": 1280,
+      "height": 800,
+      "images": [
+        {
+          "src": "/assets/work/paschain-website/source-01.png",
+          "thumbnail": "/assets/work/paschain-website/thumb-01.webp",
+          "width": 1440,
+          "height": 11054
+        }
+      ],
+      "featured": false,
+      "facts": null,
+      "sourceUrls": [
+        "https://www.figma.com/design/hyRrMbOI7KkG0JxqSeNEMI/?node-id=358-7188"
+      ],
+      "cover": "/assets/work/paschain-website/source-01.png",
+      "coverWidth": 1440,
+      "coverHeight": 11054,
+      "roleDraft": {
+        "fa": "طراحی رابط وب‌سایت شناسنامهٔ ساختمان و ارائهٔ اطلاعات ساختمان‌ها و مسیرهای دسترسی به آن‌ها.",
+        "en": "Interface design for the building-passport website, presenting building information and access paths."
+      },
+      "statusDraft": {
+        "fa": "نمونهٔ طراحی؛ وضعیت پیاده‌سازی و انتشار هنوز تأیید نشده است.",
+        "en": "Design presentation; implementation and release status have not yet been confirmed."
+      },
+      "website": {
+        "url": "https://paschain.ir/",
+        "kind": "website"
+      }
+    },
+    {
+      "id": "communere",
+      "nameEn": "Communere",
+      "nameFa": "Communere",
+      "typeEn": "Software company website design",
+      "typeFa": "طراحی وب‌سایت شرکت نرم‌افزاری",
+      "descriptionEn": "Page structure and visual interface design for the Communere software company website.",
+      "descriptionFa": "طراحی ساختار صفحه و رابط بصری وب‌سایت شرکت نرم‌افزاری Communere.",
+      "kind": "design_scroll",
+      "image": "/assets/work/communere/poster.jpg",
+      "video": "/assets/work/communere/preview.mp4",
+      "width": 1280,
+      "height": 800,
+      "images": [
+        {
+          "src": "/assets/work/communere/source-01.png",
+          "thumbnail": "/assets/work/communere/thumb-01.webp",
+          "width": 1440,
+          "height": 5209
+        }
+      ],
+      "featured": false,
+      "facts": null,
+      "sourceUrls": [
+        "https://www.figma.com/design/lt5dbegNHzTYEqBjowSQTX/?node-id=2-2"
+      ],
+      "cover": "/assets/work/communere/source-01.png",
+      "coverWidth": 1440,
+      "coverHeight": 5209,
+      "roleDraft": {
+        "fa": "طراحی ساختار صفحه و رابط بصری وب‌سایت شرکت نرم‌افزاری Communere.",
+        "en": "Page structure and visual interface design for the Communere software-company website."
+      },
+      "statusDraft": {
+        "fa": "نمونهٔ طراحی؛ وضعیت پیاده‌سازی و انتشار هنوز تأیید نشده است.",
+        "en": "Design presentation; implementation and release status have not yet been confirmed."
+      },
+      "website": {
+        "url": "https://communere.com/",
+        "kind": "website"
+      }
+    },
+    {
+      "id": "benvis",
+      "nameEn": "Benvis",
+      "nameFa": "به‌نویس",
+      "typeEn": "Writing assistant website design",
+      "typeFa": "طراحی وب‌سایت دستیار نگارش",
+      "descriptionEn": "Website design for Benvis, introducing the writing assistant and presenting product information.",
+      "descriptionFa": "طراحی وب‌سایت به‌نویس برای معرفی دستیار نگارش و ارائهٔ محتوای محصول.",
+      "kind": "design_scroll",
+      "image": "/assets/work/benvis/poster.jpg",
+      "video": "/assets/work/benvis/preview.mp4",
+      "width": 1280,
+      "height": 800,
+      "images": [
+        {
+          "src": "/assets/work/benvis/source-01.png",
+          "thumbnail": "/assets/work/benvis/thumb-01.webp",
+          "width": 1440,
+          "height": 4840
+        }
+      ],
+      "featured": false,
+      "facts": null,
+      "sourceUrls": [
+        "https://www.figma.com/design/ihroHse6MbJCnKpIdKidnq/?node-id=202-14623"
+      ],
+      "cover": "/assets/work/benvis/source-01.png",
+      "coverWidth": 1440,
+      "coverHeight": 4840,
+      "roleDraft": {
+        "fa": "طراحی رابط وب‌سایت دستیار نگارش و سازمان‌دهی محتوای معرفی محصول.",
+        "en": "Interface design and content organization for the writing-assistant website."
+      },
+      "statusDraft": {
+        "fa": "نمونهٔ طراحی؛ وضعیت پیاده‌سازی و انتشار هنوز تأیید نشده است.",
+        "en": "Design presentation; implementation and release status have not yet been confirmed."
+      }
+    },
+    {
+      "id": "hamtapay-tether",
+      "nameEn": "Hamtapay Tether",
+      "nameFa": "تتر همتاپی",
+      "typeEn": "Tether landing page design",
+      "typeFa": "طراحی صفحهٔ فرود تتر",
+      "descriptionEn": "Landing page design for Hamtapay Tether, focusing on content structure and the presentation of Tether information.",
+      "descriptionFa": "طراحی صفحهٔ فرود تتر همتاپی با تمرکز بر ساختار محتوا و ارائهٔ اطلاعات مرتبط با تتر.",
+      "kind": "design_scroll",
+      "image": "/assets/work/hamtapay-tether/poster.jpg",
+      "video": "/assets/work/hamtapay-tether/preview.mp4",
+      "width": 804,
+      "height": 502,
+      "images": [
+        {
+          "src": "/assets/work/hamtapay-tether/source-01.png",
+          "thumbnail": "/assets/work/hamtapay-tether/thumb-01.webp",
+          "width": 805,
+          "height": 4096
+        }
+      ],
+      "featured": false,
+      "facts": null,
+      "sourceUrls": [
+        "https://www.figma.com/design/0PfBoBahZ691uCheWvR1WT/?node-id=239-5355"
+      ],
+      "cover": "/assets/work/hamtapay-tether/source-01.png",
+      "coverWidth": 805,
+      "coverHeight": 4096,
+      "roleDraft": {
+        "fa": "طراحی رابط صفحهٔ فرود تتر با تمرکز بر ساختار محتوا و ارائهٔ اطلاعات مرتبط.",
+        "en": "Interface design for the Tether landing page, focusing on content structure and information presentation."
+      },
+      "statusDraft": {
+        "fa": "نمونهٔ طراحی؛ وضعیت پیاده‌سازی و انتشار هنوز تأیید نشده است.",
+        "en": "Design presentation; implementation and release status have not yet been confirmed."
+      }
+    },
+    {
+      "id": "paschain-dashboard-v1",
+      "nameEn": "PASchain Dashboard",
+      "nameFa": "داشبورد پاسچین",
+      "typeEn": "Initial building management dashboard design",
+      "typeFa": "طراحی اولیهٔ داشبورد مدیریت ساختمان",
+      "descriptionEn": "The first design version of the Paschain dashboard, presenting building management information and sections.",
+      "descriptionFa": "نسخهٔ نخست طراحی داشبورد پاسچین برای ارائهٔ اطلاعات و بخش‌های مدیریت ساختمان.",
+      "role": {
+        "fa": "طراحی محصول، رابط و تجربهٔ کاربری را به‌تنهایی بر عهده داشتم. خلاصهٔ وضعیت را در بالای داشبورد قرار دادم و پروژه‌ها و درخواست‌های اخیر را در بخش‌های جداگانه نمایش دادم.",
+        "en": "I was the sole product and UI/UX designer. I placed the status overview at the top and gave projects and recent requests separate sections."
+      },
+      "kind": "design_screen_sequence",
+      "image": "/assets/work/paschain-dashboard-v1/poster.jpg",
+      "video": "/assets/work/paschain-dashboard-v1/preview.mp4",
+      "width": 1280,
+      "height": 960,
+      "images": [
+        {
+          "src": "/assets/work/paschain-dashboard-v1/source-01.png",
+          "thumbnail": "/assets/work/paschain-dashboard-v1/thumb-01.webp",
+          "width": 1440,
+          "height": 1107
+        },
+        {
+          "src": "/assets/work/paschain-dashboard-v1/source-02.png",
+          "thumbnail": "/assets/work/paschain-dashboard-v1/thumb-02.webp",
+          "width": 1440,
+          "height": 868
+        },
+        {
+          "src": "/assets/work/paschain-dashboard-v1/source-03.png",
+          "thumbnail": "/assets/work/paschain-dashboard-v1/thumb-03.webp",
+          "width": 1440,
+          "height": 1067
+        }
+      ],
+      "featured": false,
+      "facts": null,
+      "sourceUrls": [
+        "https://www.figma.com/design/69dl9Ksu4ZTCFvwgWgz5sb/?node-id=2096-3358",
+        "https://www.figma.com/design/69dl9Ksu4ZTCFvwgWgz5sb/?node-id=621-3475",
+        "https://www.figma.com/design/69dl9Ksu4ZTCFvwgWgz5sb/?node-id=186-1247"
+      ],
+      "cover": "/assets/work/paschain-dashboard-v1/source-01.png",
+      "coverWidth": 1440,
+      "coverHeight": 1107,
+      "statusDraft": {
+        "fa": "نمونهٔ طراحی؛ وضعیت پیاده‌سازی و انتشار هنوز تأیید نشده است.",
+        "en": "Design presentation; implementation and release status have not yet been confirmed."
+      }
+    },
+    {
+      "id": "movie-data",
+      "nameEn": "Movie Data",
+      "nameFa": "مووی دیتا",
+      "typeEn": "Film discovery website design",
+      "typeFa": "طراحی وب‌سایت معرفی و جست‌وجوی فیلم",
+      "descriptionEn": "Website interface design for Movie Data, covering film discovery and search.",
+      "descriptionFa": "طراحی رابط وب‌سایت مووی دیتا برای معرفی و جست‌وجوی فیلم.",
+      "kind": "design_scroll",
+      "image": "/assets/work/movie-data/poster.jpg",
+      "video": "/assets/work/movie-data/preview.mp4",
+      "width": 1280,
+      "height": 800,
+      "images": [
+        {
+          "src": "/assets/work/movie-data/source-01.png",
+          "thumbnail": "/assets/work/movie-data/thumb-01.webp",
+          "width": 1440,
+          "height": 6815
+        }
+      ],
+      "featured": false,
+      "facts": null,
+      "sourceUrls": [
+        "https://www.figma.com/design/ihroHse6MbJCnKpIdKidnq/?node-id=202-5821"
+      ],
+      "cover": "/assets/work/movie-data/source-01.png",
+      "coverWidth": 1440,
+      "coverHeight": 6815,
+      "roleDraft": {
+        "fa": "طراحی رابط وب‌سایت معرفی و جست‌وجوی فیلم و نمایش محتوای مرتبط با فیلم‌ها.",
+        "en": "Interface design for the film-discovery website, including search and film information views."
+      },
+      "statusDraft": {
+        "fa": "نمونهٔ طراحی؛ وضعیت پیاده‌سازی و انتشار هنوز تأیید نشده است.",
+        "en": "Design presentation; implementation and release status have not yet been confirmed."
+      }
+    },
+    {
+      "id": "eightbit",
+      "nameEn": "Eight Bit",
+      "nameFa": "هشت‌بیت",
+      "typeEn": "Technology company website design",
+      "typeFa": "طراحی وب‌سایت شرکت فناوری",
+      "descriptionEn": "Page structure and visual interface design for the EightBit technology company website.",
+      "descriptionFa": "طراحی ساختار صفحه و رابط بصری وب‌سایت شرکت فناوری هشت‌بیت.",
+      "kind": "design_scroll",
+      "image": "/assets/work/eightbit/poster.jpg",
+      "video": "/assets/work/eightbit/preview.mp4",
+      "width": 1280,
+      "height": 800,
+      "images": [
+        {
+          "src": "/assets/work/eightbit/source-01.png",
+          "thumbnail": "/assets/work/eightbit/thumb-01.webp",
+          "width": 1440,
+          "height": 3951
+        }
+      ],
+      "featured": false,
+      "facts": null,
+      "sourceUrls": [
+        "https://www.figma.com/design/0PfBoBahZ691uCheWvR1WT/?node-id=239-5347"
+      ],
+      "cover": "/assets/work/eightbit/source-01.png",
+      "coverWidth": 1440,
+      "coverHeight": 3951,
+      "roleDraft": {
+        "fa": "طراحی ساختار صفحه و رابط بصری وب‌سایت معرفی شرکت فناوری هشت‌بیت.",
+        "en": "Page structure and visual interface design for the Eight Bit technology-company website."
+      },
+      "statusDraft": {
+        "fa": "نمونهٔ طراحی؛ وضعیت پیاده‌سازی و انتشار هنوز تأیید نشده است.",
+        "en": "Design presentation; implementation and release status have not yet been confirmed."
+      }
+    }
+  ],
+  "editorialGaps": [
+    {
+      "projects": [
+        "crm",
+        "notiman",
+        "dadmashop"
+      ],
+      "needs": {
+        "fa": "نقش دقیق شخصی، مسئلهٔ اولیه، تصمیم‌های تاریخی و وضعیت اجرا باید تأیید شوند. مشاهدات فعلی تحلیل خروجی‌اند.",
+        "en": "Confirm the exact personal role, original problem, historical decisions and implementation status. Current observations analyze the visible output."
+      }
+    },
+    {
+      "projects": [
+        "simotel-lite"
+      ],
+      "needs": {
+        "fa": "وضعیت انتشار فعلی دوباره بررسی شود.",
+        "en": "Reconfirm current release status."
+      }
+    },
+    {
+      "projects": [
+        "operator-panel"
+      ],
+      "needs": {
+        "fa": "پیش‌نویس روایت عمیق موجود است؛ نتیجهٔ عددی، نقل‌قول مستقیم و طرح‌های تاریخی ساخته نشوند.",
+        "en": "A detailed draft exists; do not fabricate metrics, direct quotes or historical screens."
+      }
+    }
+  ]
+}

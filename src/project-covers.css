@@ -1,0 +1,206 @@
+/* Shared gallery rules; each project has its own crop and surface. */
+.project-card .project-link {
+  border: 1px solid #e8e9ec;
+  border-radius: var(--panel-radius);
+  overflow: hidden;
+  height: 100%;
+  box-shadow: 0 2px 2px rgb(25 36 51 / 3%);
+}
+.cover-art {
+  overflow: hidden;
+  background: #edf0f0;
+}
+.cover-art__media {
+  aspect-ratio: 1.52;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  direction: ltr;
+}
+.cover-art__screen {
+  position: absolute;
+  top: 4%;
+  left: 7%;
+  width: 86%;
+  aspect-ratio: 1.40625;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 8px 18px rgb(21 43 58 / 12%), 0 1px 3px rgb(21 43 58 / 12%);
+  transition: transform 220ms ease;
+}
+.cover-art__screen > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top right;
+}
+.cover-art--operator-panel { background: #cfe9ed; }
+.cover-art--crm { background: #273fbd; }
+.cover-art--crm .cover-art__screen {
+  top: 15%;
+  left: -19%;
+  width: 114%;
+  aspect-ratio: 1.40625;
+  box-shadow: 0 8px 24px rgb(12 23 75 / 20%);
+}
+.cover-art--notiman { background: #d8cff5; }
+.cover-art--notiman .cover-art__screen {
+  top: 7.5%;
+  left: 6%;
+  width: 90%;
+  aspect-ratio: 1.52;
+}
+.cover-art__detail {
+  position: absolute;
+  left: 3%;
+  bottom: 4%;
+  width: 31%;
+  aspect-ratio: 1.35;
+  overflow: hidden;
+  border-radius: 9px;
+  background: #fff;
+  box-shadow: 0 5px 18px rgb(57 32 104 / 18%);
+}
+.cover-art__detail img {
+  position: absolute;
+  width: 389%;
+  max-width: none;
+  height: auto;
+  left: -6.5%;
+  top: -178%;
+}
+.cover-art--dadmashop { background: #05091b; }
+.cover-art--dadmashop .cover-art__screen,
+.cover-art--dadmatech .cover-art__screen {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  aspect-ratio: auto;
+  border-radius: 0;
+  box-shadow: none;
+}
+.cover-art--dadmashop .cover-art__screen > img,
+.cover-art--dadmatech .cover-art__screen > img {
+  height: auto;
+  min-height: 100%;
+  object-fit: initial;
+}
+.cover-art--simotel-lite { background: #dbeaf0; }
+.cover-art--simotel-lite .cover-art__screen {
+  top: 12%;
+  left: 5%;
+  width: 110%;
+}
+.cover-art--dadmatech { background: #0e1420; }
+.cover-art--mobile .cover-art__media {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5%;
+  padding-block: 5%;
+}
+.cover-art--simcartel-mobile { background: #dae9fc; }
+.cover-art--operator-mobile { background: #cfe9ed; }
+.cover-art--helpical-mobile { background: #dfe6f8; }
+.cover-art__mobile-screen {
+  position: relative;
+  flex: 0 0 auto;
+  height: 100%;
+  max-width: 36%;
+  border-radius: 7px;
+  overflow: hidden;
+  box-shadow: 0 5px 14px rgb(21 43 58 / 14%);
+}
+.cover-art__mobile-screen--secondary {
+  height: 88%;
+}
+.cover-art__mobile-screen img {
+  width: auto;
+  max-width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.cover-art--framed {
+  --cover-ink: var(--ink);
+  color: var(--cover-ink);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+.cover-art--framed:is(.cover-art--crm, .cover-art--dadmashop, .cover-art--dadmatech) {
+  --cover-ink: var(--surface);
+}
+.cover-art--framed .cover-art__media {
+  aspect-ratio: 1.84;
+  flex: 1 0 auto;
+}
+.cover-art--framed.cover-art--mobile .cover-art__media {
+  aspect-ratio: 1.72;
+  padding-block: 2% 5%;
+}
+.cover-art--framed:is(.cover-art--dadmashop, .cover-art--dadmatech) .cover-art__media {
+  margin-inline: 7%;
+  border-radius: 10px 10px 0 0;
+}
+.project-card .project-caption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0;
+  padding: clamp(15px, 1.65vw, 25px) clamp(15px, 2vw, 30px) 12px;
+}
+.project-card .project-caption h3 {
+  font-size: clamp(16px, 1.4vw, 20px);
+  font-weight: 600;
+  line-height: 1.4;
+}
+.project-card .project-caption p {
+  margin-top: 4px;
+  max-width: none;
+  font-size: 13px;
+  color: inherit;
+  text-align: start;
+  line-height: 1.65;
+}
+.project-arrow {
+  display: grid;
+  place-items: center;
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+  border: 1px solid color-mix(in srgb, currentColor 38%, transparent);
+  border-radius: 12px;
+  transition: background-color 180ms ease;
+}
+.project-arrow svg {
+  width: 19px;
+  height: 19px;
+  transition: transform 180ms ease;
+}
+[dir=rtl] .project-arrow svg { scale: -1 1; }
+.project-link:is(:hover, :focus-visible) .project-arrow {
+  background: color-mix(in srgb, currentColor 10%, transparent);
+}
+.project-link:is(:hover, :focus-visible) .project-arrow svg {
+  transform: translate(2px, -2px);
+}
+.project-card .project-link:focus-visible {
+  outline-offset: 3px;
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .project-link:hover .cover-art__screen { transform: translateY(-2px); }
+  .project-link:hover .cover-art--dadmashop .cover-art__screen,
+  .project-link:hover .cover-art--dadmatech .cover-art__screen { transform: none; }
+}
+@media (max-width: 700px) {
+  .project-card .project-link { border-radius: 16px; }
+  .cover-art__screen { border-radius: 6px; }
+  .cover-art__detail { border-radius: 5px; }
+  .project-card .project-caption { padding: 14px 15px 8px; }
+  .cover-art--framed .cover-art__media { aspect-ratio: 1.65; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .project-link:is(:hover, :focus-visible) .project-arrow svg { transform: none; }
+}
+
