@@ -15,7 +15,9 @@ npm run dev
 
 ## Publication
 
-Push to `main` to build, validate and deploy through GitHub Actions. The workflow publishes only `dist/client`. Local QA, source archives and backup files are excluded from this repository. Deployment preserves the original sample-work files.
+The current site is served from the `gh-pages` branch. Application source is on `main`; only the reviewed contents of `dist/client` are published. Local QA, source archives and backup files are excluded from this repository. Deployment preserves the original sample-work files.
+
+A build/test/deploy workflow is prepared locally. Enabling automatic deployment on pushes to `main` requires authorizing the GitHub CLI workflow scope and committing that workflow. Until then, a source-only push does not rebuild the live site.
 
 ```sh
 npm run build:pages
