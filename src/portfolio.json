@@ -80,7 +80,10 @@
         "fa": "وب‌سایت‌ها",
         "en": "Websites"
       },
-      "description": null,
+      "description": {
+        "fa": "وب‌سایت‌های معرفی محصول، صفحه‌های فرود و فروشگاه‌های آنلاین",
+        "en": "Product websites, landing pages, and e-commerce experiences"
+      },
       "projects": [
         "dadmatech",
         "pharamila",
@@ -105,7 +108,10 @@
         "fa": "موبایل",
         "en": "Mobile apps"
       },
-      "description": null,
+      "description": {
+        "fa": "اپلیکیشن‌های مدیریت تماس، پشتیبانی و ردیابی در صفحه‌های کوچک",
+        "en": "Call management, support, and tracking apps for small screens"
+      },
       "projects": [
         "operator-mobile",
         "simcartel-mobile",
@@ -147,13 +153,16 @@
       "cover": "/assets/work/pharamila/source-01.png",
       "coverWidth": 1440,
       "coverHeight": 1000,
-      "roleDraft": {
-        "fa": "طراحی رابط صفحهٔ اصلی فروشگاه، شامل معرفی برند، دسته‌بندی‌ها و نمایش محصولات در پروتوتایپ.",
-        "en": "Homepage interface design for the store prototype, including the brand introduction, categories and product presentation."
+      "cardCover": "/assets/work/pharamila/card-cover.webp",
+      "cardCoverWidth": 1280,
+      "cardCoverHeight": 889,
+      "role": {
+        "fa": "طراحی مستقل رابط کاربری و ساخت پروتوتایپ تعاملی جهت بررسی چیدمان و تجربهٔ مرور محصولات.",
+        "en": "Independent UI design and interactive prototyping to evaluate layout rhythm and product-browsing flow."
       },
-      "statusDraft": {
-        "fa": "نمونهٔ طراحی؛ وضعیت پیاده‌سازی و انتشار هنوز تأیید نشده است.",
-        "en": "Design presentation; implementation and release status have not yet been confirmed."
+      "status": {
+        "fa": "پروتوتایپ طراحی.",
+        "en": "Design prototype."
       }
     },
     {
@@ -162,8 +171,8 @@
       "nameFa": "الیت CRM",
       "typeEn": "Customer management workspace design",
       "typeFa": "طراحی فضای مدیریت مشتریان",
-      "descriptionEn": "The design of the Elite CRM workspace for contacts, companies, custom fields and notes. The product is in development.",
-      "descriptionFa": "طراحی فضای مدیریت مخاطبان، شرکت‌ها، فیلدهای سفارشی و یادداشت‌ها در الیت CRM. این محصول در حال توسعه است.",
+      "descriptionEn": "Workspace design for Elite CRM, covering contacts, companies, custom fields and notes.",
+      "descriptionFa": "طراحی فضای مدیریت مخاطبان، شرکت‌ها، فیلدهای سفارشی و یادداشت‌ها در الیت CRM.",
       "role": {
         "fa": "طراحی محصول، رابط و تجربهٔ کاربری را به‌تنهایی بر عهده داشتم. وضعیت مشتری، مسئول پیگیری و اقدام بعدی را در ستون‌های جداگانهٔ فهرست قرار دادم.",
         "en": "I was the sole product and UI/UX designer. I gave customer status, the follow-up owner and the next action separate columns in the list."
@@ -219,10 +228,9 @@
       "cover": "/assets/work/crm/source-02.png",
       "coverWidth": 1440,
       "coverHeight": 1024,
-      "website": {
-        "url": "https://hostedpbx.ir/",
-        "kind": "application"
-      }
+      "cardCover": "/assets/work/crm/card-cover.webp",
+      "cardCoverWidth": 1280,
+      "cardCoverHeight": 910
     },
     {
       "id": "dadmashop",
@@ -262,8 +270,8 @@
           }
         ],
         "status": {
-          "fa": "خروجی طراحی وب‌سایت.",
-          "en": "Website design presentation."
+          "fa": "وب‌سایت منتشرشده.",
+          "en": "Released website."
         },
         "evidence": [
           "Figma source export and existing local DadmaShop work"
@@ -275,13 +283,20 @@
       "cover": "/assets/work/dadmashop/source-01.png",
       "coverWidth": 1440,
       "coverHeight": 9446,
-      "roleDraft": {
-        "fa": "طراحی رابط وب‌سایت معرفی عامل خرید، با تمرکز بر معرفی محصول، قابلیت‌ها و مسیرهای ارتباط با کسب‌وکارها.",
-        "en": "Interface design for the shopping-agent website, focusing on the product introduction, capabilities and business contact paths."
-      },
       "website": {
         "url": "https://dadmashop.ir/",
         "kind": "website"
+      },
+      "cardCover": "/assets/work/dadmashop/card-cover.webp",
+      "cardCoverWidth": 1280,
+      "cardCoverHeight": 1472,
+      "role": {
+        "fa": "طراحی مستقل رابط، سازمان‌دهی روایت معرفی محصول و تعریف مسیرهای ارتباط با کسب‌وکارها.",
+        "en": "Independent UI design for DadmaShop, shaping the product narrative and business contact flows."
+      },
+      "status": {
+        "fa": "وب‌سایت منتشرشده.",
+        "en": "Released website."
       }
     },
     {
@@ -352,7 +367,10 @@
       ],
       "cover": "/assets/work/notiman/source-01.png",
       "coverWidth": 2880,
-      "coverHeight": 2048
+      "coverHeight": 2048,
+      "cardCover": "/assets/work/notiman/card-cover.webp",
+      "cardCoverWidth": 1920,
+      "cardCoverHeight": 1365
     },
     {
       "id": "operator-panel",
@@ -383,8 +401,8 @@
       ],
       "featured": true,
       "role": {
-        "fa": "طراحی تجربه و رابط دسکتاپ و موبایل، همراه با همکاری با تیم توسعه.",
-        "en": "Desktop and mobile experience and interface design, in collaboration with the development team."
+        "fa": "طراحی تجربه و رابط دسکتاپ پنل اپراتور در نسیم تلکام، هماهنگ با نسخهٔ موبایل و تیم توسعه.",
+        "en": "Desktop experience and interface design for Operator Panel at Nasim Telecom, aligned with the mobile companion and engineering team."
       },
       "facts": {
         "problem": {
@@ -419,8 +437,11 @@
       "coverHeight": 1024,
       "website": {
         "url": "https://hostedpbx.ir/",
-        "kind": "application"
-      }
+        "kind": "website"
+      },
+      "cardCover": "/assets/work/operator-panel/card-cover.webp",
+      "cardCoverWidth": 1280,
+      "cardCoverHeight": 910
     },
     {
       "id": "chatyar",
@@ -451,17 +472,20 @@
       "cover": "/assets/work/chatyar/source-01.png",
       "coverWidth": 1440,
       "coverHeight": 5958,
-      "roleDraft": {
-        "fa": "طراحی رابط وب‌سایت معرفی چت‌یار و سازمان‌دهی محتوای معرفی محصول و قابلیت‌های آن.",
-        "en": "Interface design and content organization for the ChatYar product website."
-      },
-      "statusDraft": {
-        "fa": "نمونهٔ طراحی؛ وضعیت پیاده‌سازی و انتشار هنوز تأیید نشده است.",
-        "en": "Design presentation; implementation and release status have not yet been confirmed."
-      },
       "website": {
         "url": "https://chatyar.ir/",
         "kind": "website"
+      },
+      "cardCover": "/assets/work/chatyar/card-cover.webp",
+      "cardCoverWidth": 1280,
+      "cardCoverHeight": 1472,
+      "role": {
+        "fa": "طراحی مستقل رابط و تجربهٔ کاربری وب‌سایت معرفی چت‌یار و سازمان‌دهی ساختار معرفی قابلیت‌های محصول.",
+        "en": "Independent UI/UX design for the ChatYar product website, structuring product positioning and core capabilities."
+      },
+      "status": {
+        "fa": "وب‌سایت منتشرشده.",
+        "en": "Released website."
       }
     },
     {
@@ -527,10 +551,9 @@
       "cover": "/assets/work/simotel-lite/source-01.png",
       "coverWidth": 1440,
       "coverHeight": 1024,
-      "website": {
-        "url": "https://hostedpbx.ir/",
-        "kind": "application"
-      }
+      "cardCover": "/assets/work/simotel-lite/card-cover.webp",
+      "cardCoverWidth": 1280,
+      "cardCoverHeight": 910
     },
     {
       "id": "dadmatech",
@@ -574,8 +597,8 @@
           }
         ],
         "status": {
-          "fa": "خروجی طراحی وب‌سایت.",
-          "en": "Website design presentation."
+          "fa": "وب‌سایت منتشرشده.",
+          "en": "Released website."
         },
         "evidence": [
           "Figma CV 11:11",
@@ -592,6 +615,13 @@
       "website": {
         "url": "https://dadmatech.ir/",
         "kind": "website"
+      },
+      "cardCover": "/assets/work/dadmatech/card-cover.webp",
+      "cardCoverWidth": 1280,
+      "cardCoverHeight": 1472,
+      "status": {
+        "fa": "وب‌سایت منتشرشده.",
+        "en": "Released website."
       }
     },
     {
@@ -623,17 +653,20 @@
       "cover": "/assets/work/helpical-knowledge-landing/source-01.png",
       "coverWidth": 1440,
       "coverHeight": 4185,
-      "roleDraft": {
-        "fa": "طراحی رابط صفحهٔ معرفی پایگاه دانش و ارائهٔ ساختار و قابلیت‌های محصول.",
-        "en": "Interface design for the knowledge-base landing page and presentation of its structure and capabilities."
-      },
-      "statusDraft": {
-        "fa": "نمونهٔ طراحی؛ وضعیت پیاده‌سازی و انتشار هنوز تأیید نشده است.",
-        "en": "Design presentation; implementation and release status have not yet been confirmed."
-      },
       "website": {
         "url": "https://helpical.com/",
         "kind": "website"
+      },
+      "cardCover": "/assets/work/helpical-knowledge-landing/card-cover.webp",
+      "cardCoverWidth": 1280,
+      "cardCoverHeight": 1472,
+      "role": {
+        "fa": "طراحی صفحهٔ معرفی پایگاه دانش به‌عنوان بخشی از وب‌سایت واکنش‌گرای هلپیکال (بیش از ۳۰ صفحه).",
+        "en": "Designed the knowledge-base landing experience as part of Helpical’s 30+ page responsive marketing website."
+      },
+      "status": {
+        "fa": "وب‌سایت منتشرشده.",
+        "en": "Released website."
       }
     },
     {
@@ -686,17 +719,20 @@
       "cover": "/assets/work/simotel-wizard/source-01.png",
       "coverWidth": 4320,
       "coverHeight": 2898,
-      "roleDraft": {
-        "fa": "طراحی رابط مراحل راه‌اندازی سیموتل و نمایش مسیر تنظیمات، راهنما و پایان فرایند.",
-        "en": "Interface design for the Simotel setup steps, including configuration, guidance and completion screens."
-      },
-      "statusDraft": {
-        "fa": "نمونهٔ طراحی؛ وضعیت پیاده‌سازی و انتشار هنوز تأیید نشده است.",
-        "en": "Design presentation; implementation and release status have not yet been confirmed."
-      },
       "website": {
         "url": "https://hostedpbx.ir/",
-        "kind": "application"
+        "kind": "website"
+      },
+      "cardCover": "/assets/work/simotel-wizard/card-cover.webp",
+      "cardCoverWidth": 1280,
+      "cardCoverHeight": 859,
+      "role": {
+        "fa": "طراحی ویزارد راه‌اندازی سیموتل در نسیم تلکام با هدف رفع ابهام کاربران و کاهش نیاز به پشتیبانی در تنظیم اولیهٔ نرم‌افزار.",
+        "en": "Designed the Simotel onboarding wizard at Nasim Telecom to reduce setup ambiguity and lower initial support dependency."
+      },
+      "status": {
+        "fa": "محصول منتشرشده.",
+        "en": "Released product."
       }
     },
     {
@@ -749,13 +785,25 @@
       "cover": "/assets/work/simcartel-mobile/source-01.png",
       "coverWidth": 390,
       "coverHeight": 844,
-      "roleDraft": {
-        "fa": "طراحی رابط موبایل ردیابی خودرو، شامل نماهای نقشه، کنترل از راه دور و گزارش‌ها.",
-        "en": "Mobile interface design for vehicle tracking, including map, remote-control and reporting views."
+      "cardMobileCovers": [
+        {
+          "src": "/assets/work/simcartel-mobile/card-mobile-0.webp",
+          "width": 390,
+          "height": 844
+        },
+        {
+          "src": "/assets/work/simcartel-mobile/card-mobile-1.webp",
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "role": {
+        "fa": "طراحی مستقل رابط اپلیکیشن موبایل ردیابی خودرو سیم‌کارتل، شامل نماهای نقشه، کنترل از راه دور و گزارش‌ها.",
+        "en": "Independent mobile app UI design for Simcartel vehicle tracking, covering map views, remote controls and trip reports."
       },
-      "statusDraft": {
-        "fa": "نمونهٔ طراحی؛ وضعیت پیاده‌سازی و انتشار هنوز تأیید نشده است.",
-        "en": "Design presentation; implementation and release status have not yet been confirmed."
+      "status": {
+        "fa": "خروجی طراحی اپلیکیشن.",
+        "en": "Mobile app design presentation."
       }
     },
     {
@@ -808,17 +856,20 @@
       "cover": "/assets/work/helpical-knowledge/source-01.png",
       "coverWidth": 1441,
       "coverHeight": 867,
-      "roleDraft": {
-        "fa": "طراحی رابط بخش مدیریت پایگاه دانش و سازمان‌دهی نماهای مرتبط با محتوای آن.",
-        "en": "Interface design for the knowledge-management area and organization of its content views."
-      },
-      "statusDraft": {
-        "fa": "نمونهٔ طراحی؛ وضعیت پیاده‌سازی و انتشار هنوز تأیید نشده است.",
-        "en": "Design presentation; implementation and release status have not yet been confirmed."
-      },
       "website": {
         "url": "https://helpical.com/",
         "kind": "website"
+      },
+      "cardCover": "/assets/work/helpical-knowledge/card-cover.webp",
+      "cardCoverWidth": 1280,
+      "cardCoverHeight": 770,
+      "role": {
+        "fa": "طراحی پایگاه دانش بومی هلپیکال از ابتدا در حدود ۱۰۰ صفحهٔ دسکتاپ، با تمرکز بر سازمان‌دهی محتوا و مدیریت ساختاریافتهٔ دانش.",
+        "en": "Designed Helpical’s native knowledge base from scratch (~100 desktop screens), focused on structured content organization and knowledge management."
+      },
+      "status": {
+        "fa": "محصول منتشرشده.",
+        "en": "Released product."
       }
     },
     {
@@ -865,17 +916,29 @@
       "cover": "/assets/work/operator-mobile/source-01.png",
       "coverWidth": 422,
       "coverHeight": 873,
-      "roleDraft": {
-        "fa": "طراحی رابط موبایل مدیریت تماس و دسترسی به کنترل‌های تماس متناسب با نمایشگر کوچک.",
-        "en": "Mobile call-management interface design, adapting access to call controls to a small screen."
-      },
-      "statusDraft": {
-        "fa": "نمونهٔ طراحی؛ وضعیت پیاده‌سازی و انتشار هنوز تأیید نشده است.",
-        "en": "Design presentation; implementation and release status have not yet been confirmed."
-      },
       "website": {
         "url": "https://hostedpbx.ir/",
-        "kind": "application"
+        "kind": "website"
+      },
+      "cardMobileCovers": [
+        {
+          "src": "/assets/work/operator-mobile/card-mobile-0.webp",
+          "width": 422,
+          "height": 873
+        },
+        {
+          "src": "/assets/work/operator-mobile/card-mobile-1.webp",
+          "width": 422,
+          "height": 870
+        }
+      ],
+      "role": {
+        "fa": "طراحی تجربه و رابط نسخهٔ موبایل پنل اپراتور در نسیم تلکام، با تمرکز بر دسترس‌پذیری کنترل‌های تماس در نمایشگر کوچک.",
+        "en": "Mobile experience and interface design for Operator Panel at Nasim Telecom, focused on call-control ergonomics on small screens."
+      },
+      "status": {
+        "fa": "محصول منتشرشده.",
+        "en": "Released product."
       }
     },
     {
@@ -928,22 +991,25 @@
       "cover": "/assets/work/helpical-customer/source-01.png",
       "coverWidth": 1440,
       "coverHeight": 1059,
-      "roleDraft": {
-        "fa": "طراحی رابط پنل مشتریان هلپیکال و سازمان‌دهی بخش‌ها و اطلاعات نمایش‌داده‌شده در پنل.",
-        "en": "Interface design for the Helpical customer panel and organization of its sections and information."
-      },
-      "statusDraft": {
-        "fa": "نمونهٔ طراحی؛ وضعیت پیاده‌سازی و انتشار هنوز تأیید نشده است.",
-        "en": "Design presentation; implementation and release status have not yet been confirmed."
-      },
       "website": {
         "url": "https://helpical.com/",
         "kind": "website"
+      },
+      "cardCover": "/assets/work/helpical-customer/card-cover.webp",
+      "cardCoverWidth": 1280,
+      "cardCoverHeight": 941,
+      "role": {
+        "fa": "طراحی پنل مشتریان هلپیکال از ابتدا در حدود ۵۰ صفحهٔ واکنش‌گرا برای خرید، مدیریت حساب و دریافت پشتیبانی در مسیری یکپارچه.",
+        "en": "Designed the Helpical customer portal from scratch (~50 responsive screens), unifying purchasing, account management and support."
+      },
+      "status": {
+        "fa": "محصول منتشرشده.",
+        "en": "Released product."
       }
     },
     {
       "id": "yarabot-website",
-      "nameEn": "Yarabot",
+      "nameEn": "YaraBot",
       "nameFa": "یارابات",
       "typeEn": "AI assistant website design",
       "typeFa": "طراحی وب‌سایت دستیار هوشمند",
@@ -970,13 +1036,16 @@
       "cover": "/assets/work/yarabot-website/source-01.png",
       "coverWidth": 1440,
       "coverHeight": 6771,
-      "roleDraft": {
-        "fa": "طراحی رابط وب‌سایت معرفی یارابات، برای ارائهٔ محصول و قابلیت‌های دستیار هوشمند.",
-        "en": "Interface design for the Yarabot website, presenting the product and its AI-assistant capabilities."
+      "cardCover": "/assets/work/yarabot-website/card-cover.webp",
+      "cardCoverWidth": 1280,
+      "cardCoverHeight": 1472,
+      "role": {
+        "fa": "طراحی مستقل رابط، چیدمان بخش‌های معرفی و تعریف مسیر شروع استفاده از محصول.",
+        "en": "Independent UI design for YaraBot, defining section layout and the user onboarding path."
       },
-      "statusDraft": {
-        "fa": "نمونهٔ طراحی؛ وضعیت پیاده‌سازی و انتشار هنوز تأیید نشده است.",
-        "en": "Design presentation; implementation and release status have not yet been confirmed."
+      "status": {
+        "fa": "خروجی طراحی وب‌سایت.",
+        "en": "Website design presentation."
       }
     },
     {
@@ -1026,9 +1095,12 @@
       "cover": "/assets/work/nasim-hub/source-01.png",
       "coverWidth": 1440,
       "coverHeight": 1268,
-      "statusDraft": {
-        "fa": "نمونهٔ طراحی؛ وضعیت پیاده‌سازی و انتشار هنوز تأیید نشده است.",
-        "en": "Design presentation; implementation and release status have not yet been confirmed."
+      "cardCover": "/assets/work/nasim-hub/card-cover.webp",
+      "cardCoverWidth": 1280,
+      "cardCoverHeight": 1127,
+      "status": {
+        "fa": "محصول منتشرشده.",
+        "en": "Released product."
       }
     },
     {
@@ -1064,17 +1136,20 @@
       "cover": "/assets/work/simotel-admin/source-01.png",
       "coverWidth": 4320,
       "coverHeight": 3072,
-      "roleDraft": {
-        "fa": "طراحی رابط مدیریت مرکز تلفن و سازمان‌دهی تنظیمات و اطلاعات مدیریتی سیموتل.",
-        "en": "Interface design for telephony administration and organization of Simotel settings and management information."
-      },
-      "statusDraft": {
-        "fa": "نمونهٔ طراحی؛ وضعیت پیاده‌سازی و انتشار هنوز تأیید نشده است.",
-        "en": "Design presentation; implementation and release status have not yet been confirmed."
-      },
       "website": {
         "url": "https://hostedpbx.ir/",
-        "kind": "application"
+        "kind": "website"
+      },
+      "cardCover": "/assets/work/simotel-admin/card-cover.webp",
+      "cardCoverWidth": 1280,
+      "cardCoverHeight": 910,
+      "role": {
+        "fa": "مسئول طراحی تجربه و رابط کاربری داشبورد مدیریت مرکز تلفن ابری سیموتل در نسیم تلکام، از ساختار اطلاعات تا بازبینی پیاده‌سازی.",
+        "en": "Product and UI/UX design lead for the Simotel cloud PBX administration dashboard at Nasim Telecom, from information architecture to implementation review."
+      },
+      "status": {
+        "fa": "محصول منتشرشده.",
+        "en": "Released product."
       }
     },
     {
@@ -1106,13 +1181,16 @@
       "cover": "/assets/work/buyar/source-01.png",
       "coverWidth": 1440,
       "coverHeight": 3737,
-      "roleDraft": {
-        "fa": "طراحی رابط صفحهٔ معرفی دستیار خرید و سازمان‌دهی محتوای معرفی محصول.",
-        "en": "Interface design and content organization for the shopping-assistant landing page."
+      "cardCover": "/assets/work/buyar/card-cover.webp",
+      "cardCoverWidth": 1280,
+      "cardCoverHeight": 1472,
+      "role": {
+        "fa": "طراحی مستقل ساختار صفحه، چیدمان محتوا و زبان بصری صفحهٔ معرفی.",
+        "en": "Independent page structure, content layout and visual direction for the landing page."
       },
-      "statusDraft": {
-        "fa": "نمونهٔ طراحی؛ وضعیت پیاده‌سازی و انتشار هنوز تأیید نشده است.",
-        "en": "Design presentation; implementation and release status have not yet been confirmed."
+      "status": {
+        "fa": "خروجی طراحی وب‌سایت.",
+        "en": "Website design presentation."
       }
     },
     {
@@ -1158,17 +1236,20 @@
       "cover": "/assets/work/helpical-ticketing/source-01.png",
       "coverWidth": 1366,
       "coverHeight": 1116,
-      "roleDraft": {
-        "fa": "طراحی رابط سامانهٔ تیکتینگ و ارائهٔ نماهای مدیریت و پیگیری درخواست‌ها.",
-        "en": "Interface design for the ticketing system, including request-management and follow-up views."
-      },
-      "statusDraft": {
-        "fa": "نمونهٔ طراحی؛ وضعیت پیاده‌سازی و انتشار هنوز تأیید نشده است.",
-        "en": "Design presentation; implementation and release status have not yet been confirmed."
-      },
       "website": {
         "url": "https://helpical.com/",
         "kind": "website"
+      },
+      "cardCover": "/assets/work/helpical-ticketing/card-cover.webp",
+      "cardCoverWidth": 1280,
+      "cardCoverHeight": 1046,
+      "role": {
+        "fa": "طراحی محصول و بازطراحی نسل دوم نرم‌افزار تیکتینگ هلپیکال در حدود ۲۰۰ صفحهٔ دسکتاپ و موبایل، همراه با تحلیل رفتار کاربران و همکاری با تیم توسعه.",
+        "en": "Product designer leading the second-generation Helpical ticketing redesign (~200 desktop and mobile screens), backed by user behavior analysis and engineering collaboration."
+      },
+      "status": {
+        "fa": "محصول منتشرشده.",
+        "en": "Released product."
       }
     },
     {
@@ -1200,17 +1281,16 @@
       "cover": "/assets/work/helpical-legacy-landing/source-01.png",
       "coverWidth": 1440,
       "coverHeight": 4143,
-      "roleDraft": {
-        "fa": "طراحی رابط نسخهٔ قدیمی‌تر وب‌سایت هلپیکال و ساختار معرفی محصول.",
-        "en": "Interface design and product-presentation structure for an earlier Helpical website version."
+      "cardCover": "/assets/work/helpical-legacy-landing/card-cover.webp",
+      "cardCoverWidth": 1280,
+      "cardCoverHeight": 1472,
+      "role": {
+        "fa": "طراحی رابط و ساختار محتوای نسخهٔ پیشین وب‌سایت معرفی هلپیکال در تیم محصول هلپیکال.",
+        "en": "Interface and content structure design for the earlier generation of the Helpical product website."
       },
-      "statusDraft": {
-        "fa": "نمونهٔ طراحی؛ وضعیت پیاده‌سازی و انتشار هنوز تأیید نشده است.",
-        "en": "Design presentation; implementation and release status have not yet been confirmed."
-      },
-      "website": {
-        "url": "https://helpical.com/",
-        "kind": "website"
+      "status": {
+        "fa": "نسخهٔ پیشین منتشرشده.",
+        "en": "Previously released version."
       }
     },
     {
@@ -1249,17 +1329,29 @@
       "cover": "/assets/work/helpical-mobile/source-01.png",
       "coverWidth": 800,
       "coverHeight": 1681,
-      "roleDraft": {
-        "fa": "طراحی رابط موبایل تیکتینگ هلپیکال و ارائهٔ اطلاعات درخواست‌ها در فضای محدود صفحه.",
-        "en": "Mobile interface design for Helpical ticketing and presentation of request information on a small screen."
-      },
-      "statusDraft": {
-        "fa": "نمونهٔ طراحی؛ وضعیت پیاده‌سازی و انتشار هنوز تأیید نشده است.",
-        "en": "Design presentation; implementation and release status have not yet been confirmed."
-      },
       "website": {
         "url": "https://helpical.com/",
         "kind": "website"
+      },
+      "cardMobileCovers": [
+        {
+          "src": "/assets/work/helpical-mobile/card-mobile-0.webp",
+          "width": 457,
+          "height": 960
+        },
+        {
+          "src": "/assets/work/helpical-mobile/card-mobile-1.webp",
+          "width": 457,
+          "height": 960
+        }
+      ],
+      "role": {
+        "fa": "طراحی نسخهٔ موبایل سامانهٔ تیکتینگ هلپیکال به‌عنوان بخشی از بازطراحی نسل دوم محصول، برای پاسخ‌گویی سریع و خوانایی درخواست‌ها در صفحه‌های کوچک.",
+        "en": "Mobile interface design for Helpical ticketing as part of the second-generation redesign, tailored for fast triage and legibility on small screens."
+      },
+      "status": {
+        "fa": "محصول منتشرشده.",
+        "en": "Released product."
       }
     },
     {
@@ -1291,13 +1383,16 @@
       "cover": "/assets/work/ahd-bi/source-01.png",
       "coverWidth": 1440,
       "coverHeight": 6392,
-      "roleDraft": {
-        "fa": "طراحی رابط وب‌سایت معرفی خدمات هوش تجاری و سازمان‌دهی محتوای صفحه‌ها.",
-        "en": "Interface design and content organization for the business-intelligence services website."
+      "cardCover": "/assets/work/ahd-bi/card-cover.webp",
+      "cardCoverWidth": 1280,
+      "cardCoverHeight": 1472,
+      "role": {
+        "fa": "طراحی مستقل رابط و سازمان‌دهی محتوای تخصصی خدمات هوش تجاری در ساختاری خوانا.",
+        "en": "Independent UI design, organizing technical BI service offerings into a scannable layout."
       },
-      "statusDraft": {
-        "fa": "نمونهٔ طراحی؛ وضعیت پیاده‌سازی و انتشار هنوز تأیید نشده است.",
-        "en": "Design presentation; implementation and release status have not yet been confirmed."
+      "status": {
+        "fa": "خروجی طراحی وب‌سایت.",
+        "en": "Website design presentation."
       }
     },
     {
@@ -1306,7 +1401,7 @@
       "nameFa": "پاسچین",
       "typeEn": "Building identity website design",
       "typeFa": "طراحی وب‌سایت شناسنامهٔ ساختمان",
-      "descriptionEn": "Website design for Paschain, introducing the building identity product and organizing its content.",
+      "descriptionEn": "Website design for PASchain, introducing the building identity product and organizing its content.",
       "descriptionFa": "طراحی وب‌سایت پاسچین برای معرفی محصول شناسنامهٔ ساختمان و سازمان‌دهی محتوای آن.",
       "kind": "design_scroll",
       "image": "/assets/work/paschain-website/poster.jpg",
@@ -1329,17 +1424,20 @@
       "cover": "/assets/work/paschain-website/source-01.png",
       "coverWidth": 1440,
       "coverHeight": 11054,
-      "roleDraft": {
-        "fa": "طراحی رابط وب‌سایت شناسنامهٔ ساختمان و ارائهٔ اطلاعات ساختمان‌ها و مسیرهای دسترسی به آن‌ها.",
-        "en": "Interface design for the building-passport website, presenting building information and access paths."
-      },
-      "statusDraft": {
-        "fa": "نمونهٔ طراحی؛ وضعیت پیاده‌سازی و انتشار هنوز تأیید نشده است.",
-        "en": "Design presentation; implementation and release status have not yet been confirmed."
-      },
       "website": {
         "url": "https://paschain.ir/",
         "kind": "website"
+      },
+      "cardCover": "/assets/work/paschain-website/card-cover.webp",
+      "cardCoverWidth": 1280,
+      "cardCoverHeight": 1472,
+      "role": {
+        "fa": "طراحی مستقل رابط وب‌سایت شناسنامهٔ ساختمان پاسچین و ساختاردهی مسیر معرفی خدمات و دسترسی به اطلاعات.",
+        "en": "Independent UI design for the PASchain building-passport website, structuring service presentation and information access."
+      },
+      "status": {
+        "fa": "وب‌سایت منتشرشده.",
+        "en": "Released website."
       }
     },
     {
@@ -1371,17 +1469,20 @@
       "cover": "/assets/work/communere/source-01.png",
       "coverWidth": 1440,
       "coverHeight": 5209,
-      "roleDraft": {
-        "fa": "طراحی ساختار صفحه و رابط بصری وب‌سایت شرکت نرم‌افزاری Communere.",
-        "en": "Page structure and visual interface design for the Communere software-company website."
-      },
-      "statusDraft": {
-        "fa": "نمونهٔ طراحی؛ وضعیت پیاده‌سازی و انتشار هنوز تأیید نشده است.",
-        "en": "Design presentation; implementation and release status have not yet been confirmed."
-      },
       "website": {
         "url": "https://communere.com/",
         "kind": "website"
+      },
+      "cardCover": "/assets/work/communere/card-cover.webp",
+      "cardCoverWidth": 1280,
+      "cardCoverHeight": 1472,
+      "role": {
+        "fa": "مسئول طراحی مستقل رابط، چیدمان بخش‌ها و سلسله‌مراتب بصری صفحات.",
+        "en": "Solely responsible for interface design, section architecture and visual hierarchy through an independent engagement."
+      },
+      "status": {
+        "fa": "وب‌سایت منتشرشده.",
+        "en": "Released website."
       }
     },
     {
@@ -1413,13 +1514,16 @@
       "cover": "/assets/work/benvis/source-01.png",
       "coverWidth": 1440,
       "coverHeight": 4840,
-      "roleDraft": {
-        "fa": "طراحی رابط وب‌سایت دستیار نگارش و سازمان‌دهی محتوای معرفی محصول.",
-        "en": "Interface design and content organization for the writing-assistant website."
+      "cardCover": "/assets/work/benvis/card-cover.webp",
+      "cardCoverWidth": 1280,
+      "cardCoverHeight": 1472,
+      "role": {
+        "fa": "طراحی مستقل رابط کاربری، ساختاردهی بخش‌های معرفی و تنظیم خوانایی محتوای صفحه.",
+        "en": "Independent UI design, section structuring and typographic hierarchy for the product site."
       },
-      "statusDraft": {
-        "fa": "نمونهٔ طراحی؛ وضعیت پیاده‌سازی و انتشار هنوز تأیید نشده است.",
-        "en": "Design presentation; implementation and release status have not yet been confirmed."
+      "status": {
+        "fa": "خروجی طراحی وب‌سایت.",
+        "en": "Website design presentation."
       }
     },
     {
@@ -1429,7 +1533,7 @@
       "typeEn": "Tether landing page design",
       "typeFa": "طراحی صفحهٔ فرود تتر",
       "descriptionEn": "Landing page design for Hamtapay Tether, focusing on content structure and the presentation of Tether information.",
-      "descriptionFa": "طراحی صفحهٔ فرود تتر همتاپی با تمرکز بر ساختار محتوا و ارائهٔ اطلاعات مرتبط با تتر.",
+      "descriptionFa": "طراحی صفحهٔ معرفی و خرید تتر برای همتاپی، با تمرکز بر شفافیت اطلاعات و راهنمای کاربر.",
       "kind": "design_scroll",
       "image": "/assets/work/hamtapay-tether/poster.jpg",
       "video": "/assets/work/hamtapay-tether/preview.mp4",
@@ -1451,13 +1555,16 @@
       "cover": "/assets/work/hamtapay-tether/source-01.png",
       "coverWidth": 805,
       "coverHeight": 4096,
-      "roleDraft": {
-        "fa": "طراحی رابط صفحهٔ فرود تتر با تمرکز بر ساختار محتوا و ارائهٔ اطلاعات مرتبط.",
-        "en": "Interface design for the Tether landing page, focusing on content structure and information presentation."
+      "cardCover": "/assets/work/hamtapay-tether/card-cover.webp",
+      "cardCoverWidth": 805,
+      "cardCoverHeight": 926,
+      "role": {
+        "fa": "طراحی مستقل رابط، سلسله‌مراتب محتوا و مسیر اقدام کاربر در صفحهٔ فرود.",
+        "en": "Independent UI design, content hierarchy and primary conversion flow for the landing page."
       },
-      "statusDraft": {
-        "fa": "نمونهٔ طراحی؛ وضعیت پیاده‌سازی و انتشار هنوز تأیید نشده است.",
-        "en": "Design presentation; implementation and release status have not yet been confirmed."
+      "status": {
+        "fa": "طراحی مستقل · تحویل‌شده.",
+        "en": "Independent design · delivered."
       }
     },
     {
@@ -1466,7 +1573,7 @@
       "nameFa": "داشبورد پاسچین",
       "typeEn": "Initial building management dashboard design",
       "typeFa": "طراحی اولیهٔ داشبورد مدیریت ساختمان",
-      "descriptionEn": "The first design version of the Paschain dashboard, presenting building management information and sections.",
+      "descriptionEn": "The first design version of the PASchain dashboard, presenting building management information and sections.",
       "descriptionFa": "نسخهٔ نخست طراحی داشبورد پاسچین برای ارائهٔ اطلاعات و بخش‌های مدیریت ساختمان.",
       "role": {
         "fa": "طراحی محصول، رابط و تجربهٔ کاربری را به‌تنهایی بر عهده داشتم. خلاصهٔ وضعیت را در بالای داشبورد قرار دادم و پروژه‌ها و درخواست‌های اخیر را در بخش‌های جداگانه نمایش دادم.",
@@ -1507,9 +1614,12 @@
       "cover": "/assets/work/paschain-dashboard-v1/source-01.png",
       "coverWidth": 1440,
       "coverHeight": 1107,
-      "statusDraft": {
-        "fa": "نمونهٔ طراحی؛ وضعیت پیاده‌سازی و انتشار هنوز تأیید نشده است.",
-        "en": "Design presentation; implementation and release status have not yet been confirmed."
+      "cardCover": "/assets/work/paschain-dashboard-v1/card-cover.webp",
+      "cardCoverWidth": 1280,
+      "cardCoverHeight": 984,
+      "status": {
+        "fa": "طراحی مستقل · تحویل‌شده.",
+        "en": "Independent design · delivered."
       }
     },
     {
@@ -1541,18 +1651,21 @@
       "cover": "/assets/work/movie-data/source-01.png",
       "coverWidth": 1440,
       "coverHeight": 6815,
-      "roleDraft": {
-        "fa": "طراحی رابط وب‌سایت معرفی و جست‌وجوی فیلم و نمایش محتوای مرتبط با فیلم‌ها.",
-        "en": "Interface design for the film-discovery website, including search and film information views."
+      "cardCover": "/assets/work/movie-data/card-cover.webp",
+      "cardCoverWidth": 1280,
+      "cardCoverHeight": 1472,
+      "role": {
+        "fa": "طراحی رابط، ساختار کارت‌های فیلم و تجربهٔ مرور و فیلتر در کاتالوگ.",
+        "en": "UI design focused on film card hierarchy, catalog browsing and search clarity."
       },
-      "statusDraft": {
-        "fa": "نمونهٔ طراحی؛ وضعیت پیاده‌سازی و انتشار هنوز تأیید نشده است.",
-        "en": "Design presentation; implementation and release status have not yet been confirmed."
+      "status": {
+        "fa": "خروجی طراحی وب‌سایت.",
+        "en": "Website design presentation."
       }
     },
     {
       "id": "eightbit",
-      "nameEn": "Eight Bit",
+      "nameEn": "EightBit",
       "nameFa": "هشت‌بیت",
       "typeEn": "Technology company website design",
       "typeFa": "طراحی وب‌سایت شرکت فناوری",
@@ -1579,13 +1692,16 @@
       "cover": "/assets/work/eightbit/source-01.png",
       "coverWidth": 1440,
       "coverHeight": 3951,
-      "roleDraft": {
-        "fa": "طراحی ساختار صفحه و رابط بصری وب‌سایت معرفی شرکت فناوری هشت‌بیت.",
-        "en": "Page structure and visual interface design for the Eight Bit technology-company website."
+      "cardCover": "/assets/work/eightbit/card-cover.webp",
+      "cardCoverWidth": 1280,
+      "cardCoverHeight": 1472,
+      "role": {
+        "fa": "طراحی رابط و تجربهٔ کاربری وب‌سایت اصلی مجموعهٔ هشت‌بیت و همکاری با تیم‌های فرانت‌اند و بک‌اند در پیاده‌سازی.",
+        "en": "UI/UX design for the primary EightBit company website, collaborating with front-end and back-end engineers through delivery."
       },
-      "statusDraft": {
-        "fa": "نمونهٔ طراحی؛ وضعیت پیاده‌سازی و انتشار هنوز تأیید نشده است.",
-        "en": "Design presentation; implementation and release status have not yet been confirmed."
+      "status": {
+        "fa": "وب‌سایت منتشرشده.",
+        "en": "Released website."
       }
     }
   ],
