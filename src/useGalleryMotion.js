@@ -1,262 +1,81 @@
-import { gsap } from 'gsap';
-import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { useGSAP } from '@gsap/react';
-
-gsap.registerPlugin(useGSAP, ScrollTrigger);
+import { useEffect } from 'react';
 
 export function useGalleryMotion(scope, lang, categoryId) {
-  // Global scroll progress, hero parallax, and section reveals
-  useGSAP(
-    () => {
-      const media = gsap.matchMedia();
-      media.add('(prefers-reduced-motion: no-preference)', () => {
-        // 1. Header scroll progress hairline
-        gsap.fromTo(
-          '.header-progress',
-          { scaleX: 0 },
-          {
-            scaleX: 1,
-            ease: 'none',
-            scrollTrigger: {
-              trigger: document.documentElement,
-              start: 'top top',
-              end: 'bottom bottom',
-              scrub: 0.25,
-            },
-          },
-        );
+  // Zero-dependency scroll progress hairline + IntersectionObserver section reveals.
+  useEffect(() => {
+    const root = scope.current;
+    if (!root) return;
 
-        // 2. Hero staggered entrance
-        gsap.from('.hero-reveal', {
-          opacity: 0,
-          y: 26,
-          duration: 0.72,
-          stagger: 0.08,
-          ease: 'power3.out',
-          clearProps: 'opacity,transform',
-        });
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const progressEl = root.querySelector('.header-progress');
+    const sections = [...root.querySelectorAll('.reveal-section')];
 
-        // 3. Differential hero parallax on scroll
-        gsap.to('.hero-headline-col', {
-          yPercent: -8,
-          ease: 'none',
-          scrollTrigger: {
-            trigger: '.swiss-hero',
-            start: 'top top',
-            end: 'bottom top',
-            scrub: 0.6,
-          },
-        });
+    let frame = 0;
+    const updateProgress = () => {
+      frame = 0;
+      if (!progressEl) return;
+      const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+      const ratio = scrollable > 0 ? Math.min(1, Math.max(0, window.scrollY / scrollable)) : 0;
+      progressEl.style.transform = `scaleX(${ratio})`;
+    };
 
-        gsap.to('.hero-bio-col', {
-          yPercent: 6,
-          ease: 'none',
-          scrollTrigger: {
-            trigger: '.swiss-hero',
-            start: 'top top',
-            end: 'bottom top',
-            scrub: 0.6,
-          },
-        });
+    const onScroll = () => {
+      if (!frame) frame = requestAnimationFrame(updateProgress);
+    };
 
-        // 4. Scroll-triggered section reveals
-        gsap.utils.toArray('.reveal-section').forEach((section) => {
-          gsap.from(section, {
-            opacity: 0,
-            y: 30,
-            duration: 0.7,
-            ease: 'power3.out',
-            clearProps: 'opacity,transform',
-            scrollTrigger: {
-              trigger: section,
-              start: 'top 88%',
-              once: true,
-            },
-          });
-        });
+    updateProgress();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll, { passive: true });
 
-        // 5. Approach pillars stagger
-        gsap.from('.pillar-item', {
-          opacity: 0,
-          y: 22,
-          duration: 0.6,
-          stagger: 0.1,
-          ease: 'power2.out',
-          clearProps: 'opacity,transform',
-          scrollTrigger: {
-            trigger: '.pillars-grid',
-            start: 'top 85%',
-            once: true,
-          },
-        });
-      });
-
-      return () => media.revert();
-    },
-    { scope, dependencies: [lang], revertOnUpdate: true },
-  );
-
-  // Gallery-specific parallax, staggered reveal, and interactive hover micro-parallax
-  useGSAP(
-    () => {
-      const media = gsap.matchMedia();
-      const cleanups = [];
-
-      media.add('(prefers-reduced-motion: no-preference)', () => {
-        const cells = gsap.utils.toArray('.swiss-cell');
-        if (!cells.length) return;
-
-        // Crisp wave entrance when switching categories or loading
-        gsap.from(cells, {
-          opacity: 0,
-          y: 28,
-          duration: 0.58,
-          stagger: 0.055,
-          ease: 'power3.out',
-          clearProps: 'opacity,transform',
-        });
-
-        // Multi-speed vertical parallax per cell & inner UI screen
-        cells.forEach((cell, idx) => {
-          const isOffset = cell.classList.contains('swiss-cell--offset');
-          const screen = cell.querySelector('.cover-art__screen');
-          const detail = cell.querySelector('.cover-art__detail');
-          const mobileScreens = cell.querySelectorAll('.cover-art__mobile-screen');
-
-          if (isOffset) {
-            gsap.fromTo(
-              cell.querySelector('.swiss-cell-inner'),
-              { y: 26 },
-              {
-                y: -26,
-                ease: 'none',
-                scrollTrigger: {
-                  trigger: cell,
-                  start: 'top bottom',
-                  end: 'bottom top',
-                  scrub: 0.75,
-                },
-              },
-            );
-          }
-
-          if (screen) {
-            const shift = idx % 2 === 0 ? -16 : 16;
-            gsap.fromTo(
-              screen,
-              { y: -shift },
-              {
-                y: shift,
-                ease: 'none',
-                scrollTrigger: {
-                  trigger: cell,
-                  start: 'top bottom',
-                  end: 'bottom top',
-                  scrub: 0.85,
-                },
-              },
-            );
-          }
-
-          if (detail) {
-            gsap.fromTo(
-              detail,
-              { y: 24 },
-              {
-                y: -24,
-                ease: 'none',
-                scrollTrigger: {
-                  trigger: cell,
-                  start: 'top bottom',
-                  end: 'bottom top',
-                  scrub: 0.6,
-                },
-              },
-            );
-          }
-
-          if (mobileScreens.length) {
-            mobileScreens.forEach((mob, mIdx) => {
-              const dir = mIdx % 2 === 0 ? -14 : 14;
-              gsap.fromTo(
-                mob,
-                { y: -dir },
-                {
-                  y: dir,
-                  ease: 'none',
-                  scrollTrigger: {
-                    trigger: cell,
-                    start: 'top bottom',
-                    end: 'bottom top',
-                    scrub: 0.7,
-                  },
-                },
-              );
-            });
-          }
-
-          // Pointer micro-parallax on hover (desktop)
-          if (window.matchMedia('(hover: hover)').matches) {
-            const mediaBox = cell.querySelector('.swiss-media-frame');
-            const target = screen || mediaBox;
-            if (!mediaBox || !target) return;
-
-            const onMove = (e) => {
-              const rect = mediaBox.getBoundingClientRect();
-              const rx = (e.clientX - rect.left) / rect.width - 0.5;
-              const ry = (e.clientY - rect.top) / rect.height - 0.5;
-              gsap.to(target, {
-                x: rx * 10,
-                scale: 1.018,
-                duration: 0.35,
-                ease: 'power2.out',
-                overwrite: 'auto',
-              });
-              if (detail) {
-                gsap.to(detail, {
-                  x: rx * 18,
-                  duration: 0.35,
-                  ease: 'power2.out',
-                  overwrite: 'auto',
-                });
-              }
-            };
-
-            const onLeave = () => {
-              gsap.to(target, {
-                x: 0,
-                scale: 1,
-                duration: 0.45,
-                ease: 'power3.out',
-                overwrite: 'auto',
-              });
-              if (detail) {
-                gsap.to(detail, {
-                  x: 0,
-                  duration: 0.45,
-                  ease: 'power3.out',
-                  overwrite: 'auto',
-                });
-              }
-            };
-
-            mediaBox.addEventListener('mousemove', onMove);
-            mediaBox.addEventListener('mouseleave', onLeave);
-            cleanups.push(() => {
-              mediaBox.removeEventListener('mousemove', onMove);
-              mediaBox.removeEventListener('mouseleave', onLeave);
-            });
-          }
-        });
-
-        ScrollTrigger.refresh();
-      });
-
+    if (reducedMotion || typeof IntersectionObserver === 'undefined') {
+      sections.forEach((section) => section.classList.add('is-revealed'));
       return () => {
-        cleanups.forEach((fn) => fn());
-        media.revert();
+        if (frame) cancelAnimationFrame(frame);
+        window.removeEventListener('scroll', onScroll);
+        window.removeEventListener('resize', onScroll);
       };
-    },
-    { scope, dependencies: [lang, categoryId], revertOnUpdate: true },
-  );
+    }
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-revealed');
+            observer.unobserve(entry.target);
+          }
+        }
+      },
+      { rootMargin: '0px 0px -8% 0px', threshold: 0.05 },
+    );
+
+    sections.forEach((section) => {
+      const rect = section.getBoundingClientRect();
+      if (rect.top < window.innerHeight * 0.94) {
+        section.classList.add('is-revealed');
+      } else {
+        observer.observe(section);
+      }
+    });
+
+    return () => {
+      if (frame) cancelAnimationFrame(frame);
+      window.removeEventListener('scroll', onScroll);
+      window.removeEventListener('resize', onScroll);
+      observer.disconnect();
+    };
+  }, [scope, lang]);
+
+  // Recalculate progress bar when switching category tabs changes document height
+  useEffect(() => {
+    const root = scope.current;
+    if (!root) return;
+    const progressEl = root.querySelector('.header-progress');
+    if (!progressEl) return;
+    const frame = requestAnimationFrame(() => {
+      const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+      const ratio = scrollable > 0 ? Math.min(1, Math.max(0, window.scrollY / scrollable)) : 0;
+      progressEl.style.transform = `scaleX(${ratio})`;
+    });
+    return () => cancelAnimationFrame(frame);
+  }, [scope, categoryId]);
 }
