@@ -5,6 +5,7 @@ import { ProjectCover } from './ProjectCover';
 import { SiteHeader } from './SiteHeader';
 import { ProjectDialog } from './ProjectDialog';
 import { useGalleryMotion } from './useGalleryMotion';
+import { ArrowDiagonal, ArrowDown, ArrowForward, CheckIcon } from './Icons';
 
 const byId = new Map(portfolio.projects.map((p) => [p.id, p]));
 const categories = portfolio.categories.map((category) => ({
@@ -46,29 +47,31 @@ function formatNumber(num, fa, minDigits = 1) {
   }).format(num);
 }
 
-// Concept 1 asymmetric museum rhythm:
-// Row 1 (index 0,1,2): 50% wide feature + 25% top + 25% staggered offset (just like Concept 1!)
-// Remaining items fill clean 12-col Swiss grid rows without orphan gaps.
+function formatPhone(raw, fa) {
+  if (fa) {
+    const local = raw.replace(/^\+98/, '0');
+    const grouped = local.replace(/^(\d{4})(\d{3})(\d{4})$/, '$1 $2 $3');
+    return grouped.replace(/\d/g, (digit) => '۰۱۲۳۴۵۶۷۸۹'[Number(digit)]);
+  }
+  return raw.replace(/^(\+98)(\d{3})(\d{3})(\d{4})$/, '$1 $2 $3 $4');
+}
+
+// Balanced 12-column Swiss editorial rows with zero orphan gaps and zero awkward offsets.
+// Row 1 showcases 2 lead works (6+6) for enterprise & websites, followed by crisp 3-up / 2-up cadence.
 function getSwissCellLayout(index, total) {
   if (total === 3) {
-    return index === 1 ? 'span-4 swiss-cell--offset' : 'span-4';
+    return 'span-4';
   }
-  if (index === 0) return 'span-6 swiss-cell--lead';
-  if (index === 1) return 'span-3';
-  if (index === 2) return 'span-3 swiss-cell--offset';
-
   if (total === 11) {
-    // Remaining 8 items: row 2 (4+4+4), row 3 (6+6), row 4 (4+4+4)
-    if (index === 6 || index === 7) return 'span-6';
+    // 2 (6+6) + 3 (4+4+4) + 3 (4+4+4) + 3 (4+4+4) = 11
+    if (index === 0 || index === 1) return 'span-6 swiss-cell--lead';
     return 'span-4';
   }
   if (total === 15) {
-    // Remaining 12 items: alternating 2-up (6+6) and 3-up (4+4+4)
-    if (index === 3 || index === 4) return 'span-6';
-    if (index === 5 || index === 6 || index === 7) return index === 6 ? 'span-4 swiss-cell--offset' : 'span-4';
-    if (index === 8 || index === 9) return 'span-6';
-    if (index === 10 || index === 11 || index === 12) return 'span-4';
-    return 'span-6';
+    // 2 (6+6) + 3 (4+4+4) + 2 (6+6) + 3 (4+4+4) + 2 (6+6) + 3 (4+4+4) = 15
+    if (index === 0 || index === 1) return 'span-6 swiss-cell--lead';
+    if (index === 5 || index === 6 || index === 10 || index === 11) return 'span-6';
+    return 'span-4';
   }
   return 'span-4';
 }
@@ -104,19 +107,21 @@ function ProjectCell({ project, index, total, lang, openProject }) {
             <ProjectCover
               project={project}
               title={fa ? `نمای طراحی ${title}` : `${title} design preview`}
-              eager={index < 3}
+              eager={index < 2}
               priority={index === 0}
             />
           </div>
 
           <div className="swiss-caption">
             <div className="swiss-caption-top">
-              <h3 id={titleId} dir="auto">
+              <h3 id={titleId}>
                 <span className="swiss-num">{numLabel}</span>
-                <span className="swiss-dash" aria-hidden="true"> — </span>
-                <span>{title}</span>
+                <span className="swiss-dash" aria-hidden="true">—</span>
+                <bdi>{title}</bdi>
               </h3>
-              <span className="swiss-arrow" aria-hidden="true">↗</span>
+              <span className="swiss-arrow" aria-hidden="true">
+                <ArrowDiagonal size={16} />
+              </span>
             </div>
 
             <div className="swiss-caption-sub">
@@ -203,9 +208,11 @@ function ProjectGallery({ categoryId, lang, onCategoryChange, openProject }) {
             ))}
           </div>
 
-          <p className="swiss-category-summary">
-            {activeCategory.description?.[lang]}
-          </p>
+          {activeCategory.description?.[lang] && (
+            <p className="swiss-category-summary">
+              {activeCategory.description[lang]}
+            </p>
+          )}
         </div>
       </div>
 
@@ -253,6 +260,7 @@ export function App() {
   const [activeId, setActiveId] = useState(hashProject);
   const [categoryId, setCategoryId] = useState(() => galleryCategory(activeId));
   const [emailStatus, setEmailStatus] = useState('');
+  const [emailCopied, setEmailCopied] = useState(false);
   const previousFocus = useRef(null);
   const savedScrollY = useRef(null);
   const activeProject = useRef(activeId);
@@ -269,6 +277,15 @@ export function App() {
     document.title = fa ? 'علی شیخ‌زاده — طراح محصول' : 'Ali Sheykhzade — Product Designer';
     document.querySelector('meta[name="description"]')?.setAttribute('content', profile.intro[lang]);
   }, [lang, fa]);
+
+  useEffect(() => {
+    if (!emailCopied) return;
+    const timer = setTimeout(() => {
+      setEmailCopied(false);
+      setEmailStatus('');
+    }, 3200);
+    return () => clearTimeout(timer);
+  }, [emailCopied]);
 
   useLayoutEffect(() => {
     if (!contactAnchorPending.current) return;
@@ -297,6 +314,7 @@ export function App() {
       const nextLang = new URLSearchParams(location.search).get('lang') === 'en' ? 'en' : 'fa';
       setLang(nextLang);
       setEmailStatus('');
+      setEmailCopied(false);
       const next = hashProject();
       const opener = previousFocus.current;
       const prevScroll = savedScrollY.current;
@@ -408,14 +426,17 @@ export function App() {
     else url.searchParams.delete('lang');
     history.replaceState(history.state, '', url);
     setEmailStatus('');
+    setEmailCopied(false);
     setLang(next);
   };
 
   const copyEmail = async () => {
     try {
       await navigator.clipboard.writeText(profile.email);
+      setEmailCopied(true);
       setEmailStatus(t('نشانی ایمیل کپی شد.', 'Email copied.'));
     } catch {
+      setEmailCopied(false);
       setEmailStatus(
         t('نشانی ایمیل را از متن انتخاب و کپی کنید.', 'Select and copy the email address above.'),
       );
@@ -474,7 +495,7 @@ export function App() {
               <div className="hero-meta-strip">
                 <span>{profile.focus[lang]}</span>
                 <span className="meta-dot" aria-hidden="true">·</span>
-                <span>
+                <span className="meta-count">
                   {fa
                     ? `${formatNumber(portfolio.projects.length, true)} اثر مستند`
                     : `${portfolio.projects.length} documented works`}
@@ -486,13 +507,17 @@ export function App() {
               <p className="hero-bio">{profile.intro[lang]}</p>
               <div className="hero-links">
                 <a className="swiss-action-primary" href="#works">
-                  {t('مرور نمونه‌کارها', 'Explore work')} <span aria-hidden="true">↓</span>
+                  <span>{t('مرور نمونه‌کارها', 'Explore work')}</span>
+                  <ArrowDown size={15} />
                 </a>
                 <a className="swiss-action-link" href={profile.resume} target="_blank" rel="noopener">
-                  {t('رزومهٔ فارسی', 'Persian résumé')} <span>PDF ↗</span>
+                  <span>{t('رزومهٔ فارسی', 'Persian résumé')}</span>
+                  <span className="action-tag" lang="en">PDF</span>
+                  <ArrowDiagonal size={14} className="action-icon" />
                 </a>
                 <a className="swiss-action-link" href="#contact">
-                  {t('گفت‌وگوی همکاری', 'Get in touch')} <span>←</span>
+                  <span>{t('گفت‌وگوی همکاری', 'Get in touch')}</span>
+                  <ArrowForward size={14} className="action-icon" />
                 </a>
               </div>
             </div>
@@ -514,11 +539,15 @@ export function App() {
           <div className="swiss-shell">
             <div className="swiss-section-head">
               <div>
-                <span className="swiss-section-index">{t('۰۳ / رویکرد و پیشینه', '03 / Approach & background')}</span>
+                <span className="swiss-section-index">
+                  {t('۰۳ / رویکرد و پیشینه', '03 / Approach & background')}
+                </span>
                 <h2 id="about-title">{t('رویکرد و تجربه', 'Approach and experience')}</h2>
               </div>
               <a className="swiss-action-link" href={profile.resume} target="_blank" rel="noopener">
-                {t('مشاهدهٔ کامل رزومه', 'View full résumé')} <span>PDF ↗</span>
+                <span>{t('مشاهدهٔ کامل رزومه', 'View full résumé')}</span>
+                <span className="action-tag" lang="en">PDF</span>
+                <ArrowDiagonal size={14} className="action-icon" />
               </a>
             </div>
 
@@ -536,30 +565,24 @@ export function App() {
 
         <section className="swiss-contact reveal-section" id="contact" aria-labelledby="contact-title">
           <div className="swiss-shell">
-            <div className="swiss-contact-top">
+            <div className="swiss-section-head swiss-contact-head">
               <div>
                 <span className="swiss-section-index">{t('۰۴ / تماس و همکاری', '04 / Contact')}</span>
                 <h2 id="contact-title">{t('گفت‌وگو دربارهٔ همکاری', 'Discuss collaboration')}</h2>
               </div>
-              <button
-                type="button"
-                className="swiss-lang swiss-lang--contact"
-                onClick={(event) => toggleLanguage(event.currentTarget)}
-                aria-label={t('Switch to English', 'تغییر زبان به فارسی')}
-                lang={fa ? 'en' : 'fa'}
-              >
-                <span className={fa ? 'is-active' : undefined}>FA</span>
-                <span className="lang-slash" aria-hidden="true">/</span>
-                <span className={!fa ? 'is-active' : undefined}>EN</span>
-              </button>
             </div>
 
             <div className="swiss-email-band">
               <a className="contact-email" href={`mailto:${profile.email}`} dir="ltr">
                 {profile.email}
               </a>
-              <button type="button" className="swiss-copy-btn" onClick={copyEmail}>
-                {t('کپی نشانی ایمیل', 'Copy email')}
+              <button
+                type="button"
+                className={`swiss-copy-btn${emailCopied ? ' is-copied' : ''}`}
+                onClick={copyEmail}
+              >
+                {emailCopied && <CheckIcon size={14} />}
+                <span>{emailCopied ? t('کپی شد', 'Copied') : t('کپی نشانی ایمیل', 'Copy email')}</span>
               </button>
             </div>
             <p className="copy-status" role="status" aria-live="polite">
@@ -577,12 +600,13 @@ export function App() {
                   )}
                 </p>
                 <a
-                  className="text-link"
+                  className="swiss-action-link swiss-contact-cta"
                   href={`mailto:${profile.email}?subject=${encodeURIComponent(
                     t('همکاری شغلی — علی شیخ‌زاده', 'Employment — Ali Sheykhzade'),
                   )}`}
                 >
-                  {t('ایمیل دربارهٔ فرصت شغلی', 'Email about a design role')} ↗
+                  <span>{t('ایمیل دربارهٔ فرصت شغلی', 'Email about a design role')}</span>
+                  <ArrowDiagonal size={14} className="action-icon" />
                 </a>
               </article>
 
@@ -596,29 +620,28 @@ export function App() {
                   )}
                 </p>
                 <a
-                  className="text-link"
+                  className="swiss-action-link swiss-contact-cta"
                   href={`mailto:${profile.email}?subject=${encodeURIComponent(
                     t('گفت‌وگو دربارهٔ پروژه', 'Project conversation'),
                   )}`}
                 >
-                  {t('ایمیل دربارهٔ پروژه', 'Email about a project')} ↗
+                  <span>{t('ایمیل دربارهٔ پروژه', 'Email about a project')}</span>
+                  <ArrowDiagonal size={14} className="action-icon" />
                 </a>
               </article>
             </div>
 
             <div className="contact-links">
               <a href={profile.linkedin} target="_blank" rel="noopener" lang="en">
-                LinkedIn ↗
+                <span>LinkedIn</span>
+                <ArrowDiagonal size={14} className="action-icon" />
               </a>
               <a href={profile.dribbble} target="_blank" rel="noopener" lang="en">
-                Dribbble ↗
+                <span>Dribbble</span>
+                <ArrowDiagonal size={14} className="action-icon" />
               </a>
-              <a href={`tel:${profile.phone}`} dir="ltr">
-                {fa
-                  ? profile.phone
-                      .replace(/^\+98/, '0')
-                      .replace(/\d/g, (digit) => '۰۱۲۳۴۵۶۷۸۹'[Number(digit)])
-                  : profile.phone}
+              <a className="contact-phone" href={`tel:${profile.phone}`} dir="ltr">
+                <bdi dir="ltr">{formatPhone(profile.phone, fa)}</bdi>
               </a>
             </div>
           </div>
@@ -628,11 +651,17 @@ export function App() {
           <span>
             {profile.name[lang]} — {t('طراح محصول', 'Product designer')}
           </span>
-          <span>© {formatNumber(2026, fa)}</span>
+          <span className="footer-year">© {formatNumber(2026, fa)}</span>
         </footer>
       </main>
 
-      <ProjectDialog project={byId.get(activeId)} category={categoryByProject.get(activeId)} lang={lang} onClose={closeProject} navigate={navigateProject} />
+      <ProjectDialog
+        project={byId.get(activeId)}
+        category={categoryByProject.get(activeId)}
+        lang={lang}
+        onClose={closeProject}
+        navigate={navigateProject}
+      />
     </div>
   );
 }
